@@ -21,7 +21,7 @@ export const InteractiveTerminal = () => {
             Knolink Engineering Console [v2.4.0-prod]
           </p>
           <p className="text-neutral-400 text-xs leading-relaxed">
-            Active Node: <span className="text-neutral-200 font-mono">thuso@knolink.co.za</span> • Runtimes: <span className="text-neutral-300 font-mono">Apolemia / Entropy</span>
+            Active Node: <span className="text-neutral-200 font-mono">thuso@knolink.co.za</span> • Runtimes: <span className="text-neutral-300 font-mono">Apolemia / Soma</span>
           </p>
           <p className="text-[11px] text-neutral-500">
             Type <span className="text-white font-mono font-medium">help</span> or click the command pills above to explore.
@@ -58,7 +58,7 @@ export const InteractiveTerminal = () => {
               <div><span className="text-white font-semibold">knolink</span> - Knolink AI workspace architecture</div>
               <div><span className="text-white font-semibold">stack</span> - Core technical stack & tools</div>
               <div><span className="text-white font-semibold">projects</span> - Shipped systems & live demos</div>
-              <div><span className="text-white font-semibold">education</span> - BSc Honours & IT degrees, credentials</div>
+              <div><span className="text-white font-semibold">education</span> - Experience, degrees & credentials</div>
               <div><span className="text-white font-semibold">contact</span> - Direct channels (Work & Personal)</div>
               <div><span className="text-white font-semibold">hire</span> - Why collaborate with Thuso</div>
               <div><span className="text-white font-semibold">clear</span> - Clear terminal session</div>
@@ -70,14 +70,14 @@ export const InteractiveTerminal = () => {
       case "whoami":
         output = (
           <div className="space-y-2 text-xs sm:text-sm text-neutral-300">
-            <p className="text-white font-semibold">Thuso Ndou — Full-Stack Software Engineer & Data Scientist</p>
+            <p className="text-white font-semibold">Thuso Ndou: Data Engineer, Software Engineer & Founder of Knolink</p>
             <p>
-              Architect and developer of <span className="text-white font-medium">Knolink</span> (an AI-powered workspace for deep research). Currently studying <strong className="text-white">BSc (Honours) in Data Science at Eduvos</strong>, and holds a <strong className="text-white">BSc in Information Technology from North-West University</strong>. Skilled in TypeScript, React, Node.js/Express, Python data pipelines, Pinecone vector search, and Azure Cloud.
+              <strong className="text-white">Data Engineer at Wits Enterprise</strong> on the Dark Room projects (Wits × merSETA), building skills-mapping taxonomies with ESCO and OFO. Founder of <span className="text-white font-medium">Knolink</span>. Holds a <strong className="text-white">BSc in Information Technology from North-West University</strong>, with postgraduate <strong className="text-white">BSc (Honours) in Data Science</strong> coursework at Eduvos (incomplete). Skilled in Python data pipelines, SQL/Postgres, TypeScript, React, Node.js, and Azure Cloud.
             </p>
             <div className="flex flex-wrap gap-2 pt-1 text-xs">
-              <span className="px-2 py-0.5 bg-neutral-900 border border-neutral-800 text-neutral-300 rounded font-mono">30+ Shipped Projects</span>
-              <span className="px-2 py-0.5 bg-neutral-900 border border-neutral-800 text-neutral-300 rounded font-mono">BSc Hons Data Science (Eduvos)</span>
+              <span className="px-2 py-0.5 bg-neutral-900 border border-neutral-800 text-neutral-300 rounded font-mono">Data Engineer @ Wits Enterprise</span>
               <span className="px-2 py-0.5 bg-neutral-900 border border-neutral-800 text-neutral-300 rounded font-mono">North-West Univ BSc IT</span>
+              <span className="px-2 py-0.5 bg-neutral-900 border border-neutral-800 text-neutral-300 rounded font-mono">BSc Hons Data Science (Incomplete)</span>
             </div>
           </div>
         );
@@ -88,20 +88,17 @@ export const InteractiveTerminal = () => {
           <div className="space-y-3 text-xs sm:text-sm text-neutral-300">
             <div className="flex items-center gap-2 text-white font-semibold">
               <KnolinkIcon size={18} className="w-4 h-auto" />
-              <span>Knolink — Systems for Machine Intelligence (knolink.co.za)</span>
+              <span>Knolink: Systems for Machine Intelligence (knolink.co.za)</span>
             </div>
             <p className="text-neutral-300 text-xs leading-relaxed">
               Knolink is an independent research and engineering company building systems for machine intelligence.
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs font-mono">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono">
               <div className="p-2 bg-[#0a0a0a] rounded border border-neutral-800">
-                <span className="text-white font-semibold">APOLEMIA:</span> High-throughput inference runtime (activation sparsity, dynamic KV-cache).
+                <span className="text-white font-semibold">APOLEMIA:</span> Understory backend platform: Postgres, auth, storage, AI Gateway & RAG.
               </div>
               <div className="p-2 bg-[#0a0a0a] rounded border border-neutral-800">
-                <span className="text-white font-semibold">ENTROPY IDE:</span> Context-aware AST compiler & browser-native workspace.
-              </div>
-              <div className="p-2 bg-[#0a0a0a] rounded border border-neutral-800">
-                <span className="text-white font-semibold">PRAXIS RL:</span> Strategic reinforcement learning via self-play & deep MCTS.
+                <span className="text-white font-semibold">SOMA IDE:</span> Context-aware AST compiler & browser-native workspace.
               </div>
             </div>
             <div className="flex items-center gap-3 text-xs text-neutral-400 pt-1">
@@ -125,7 +122,10 @@ export const InteractiveTerminal = () => {
                 <span className="text-white font-semibold">Frontend:</span> React, Next.js, Tailwind CSS, Responsive Web, Wasm
               </div>
               <div className="p-2 bg-[#0a0a0a] border border-neutral-800 rounded">
-                <span className="text-white font-semibold">Backend & Data:</span> Node.js, Express, REST APIs, MongoDB, Firebase
+                <span className="text-white font-semibold">Backend & Data:</span> Node.js, Express, REST APIs, PostgreSQL, MongoDB, Firebase
+              </div>
+              <div className="p-2 bg-[#0a0a0a] border border-neutral-800 rounded">
+                <span className="text-white font-semibold">Data Engineering:</span> Python, Pandas, SQL, ETL pipelines, ESCO/OFO skills taxonomies
               </div>
               <div className="p-2 bg-[#0a0a0a] border border-neutral-800 rounded">
                 <span className="text-white font-semibold">AI & Cloud:</span> OpenAI API, Pinecone, Microsoft Azure, Docker, Git
@@ -141,19 +141,19 @@ export const InteractiveTerminal = () => {
             <p className="text-white font-semibold">Key Shipped & Active Systems:</p>
             <ul className="space-y-1.5 list-disc list-inside text-xs">
               <li>
-                <span className="text-white font-medium">Knolink</span> — Ecosystem for Machine Intelligence (<a href="https://knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white underline">Live</a>)
+                <span className="text-white font-medium">Knolink</span>: Ecosystem for Machine Intelligence (<a href="https://knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white underline">Live</a>)
               </li>
               <li>
-                <span className="text-white font-medium">Apolemia</span> — High-Throughput Inference Runtime & KV-Cache Sparsity Engine (<a href="https://apolemia.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white underline">Live</a>)
+                <span className="text-white font-medium">Apolemia</span>: Backend & AI Platform with managed Postgres, auth, storage, AI Endpoints & Knowledge Bases (<a href="https://apolemia.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white underline">Live</a>)
               </li>
               <li>
-                <span className="text-white font-medium">Entropy</span> — Intelligent Developer IDE & AST Compiler (<a href="https://entropy.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white underline">Live Alpha</a>)
+                <span className="text-white font-medium">Soma</span>: Intelligent Developer IDE & AST Compiler (<a href="https://soma.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white underline">Live Alpha</a>)
               </li>
               <li>
-                <span className="text-white font-medium">Roots Online Butchery</span> — Full-Stack E-Commerce with Stripe payments & admin inventory (<a href="https://github.com/Thuso-Ndou/rootsonlinebutchery" target="_blank" rel="noopener noreferrer" className="text-white underline">GitHub</a>)
+                <span className="text-white font-medium">Roots Online Butchery</span>: Full-Stack E-Commerce with Stripe payments & admin inventory (<a href="https://github.com/Thuso-Ndou/rootsonlinebutchery" target="_blank" rel="noopener noreferrer" className="text-white underline">GitHub</a>)
               </li>
               <li>
-                <span className="text-white font-medium">Decimal to Binary Converter</span> — Clean mathematical algorithmic conversion tool (<a href="https://dec2bin-eight.vercel.app" target="_blank" rel="noopener noreferrer" className="text-white underline">Live</a>)
+                <span className="text-white font-medium">Decimal to Binary Converter</span>: Clean mathematical algorithmic conversion tool (<a href="https://dec2bin-eight.vercel.app" target="_blank" rel="noopener noreferrer" className="text-white underline">Live</a>)
               </li>
             </ul>
           </div>
@@ -163,10 +163,11 @@ export const InteractiveTerminal = () => {
       case "education":
         output = (
           <div className="space-y-1.5 text-xs sm:text-sm text-neutral-300">
-            <p className="text-white font-semibold">Academic & Professional Credentials:</p>
+            <p className="text-white font-semibold">Experience & Credentials:</p>
             <div className="space-y-1 text-xs">
-              <div className="text-neutral-200">🎓 <strong className="text-white">BSc (Honours) in Data Science</strong> (In Progress) — Eduvos</div>
-              <div className="text-neutral-200">🎓 <strong className="text-white">BSc in Information Technology</strong> — North-West University (NWU)</div>
+              <div className="text-neutral-200">💼 <strong className="text-white">Data Engineer</strong> (Nov 2026 - Present), Wits Enterprise · Dark Room Projects (Wits × merSETA)</div>
+              <div className="text-neutral-200">🎓 <strong className="text-white">BSc in Information Technology</strong>, North-West University (NWU)</div>
+              <div className="text-neutral-200">🎓 <strong className="text-white">BSc (Honours) in Data Science</strong> (Incomplete), Eduvos</div>
               <div className="text-neutral-300">📜 <strong className="text-white">IBM Data Science Professional</strong> Certificate</div>
               <div className="text-neutral-300">☁️ <strong className="text-white">Microsoft Azure Cloud</strong> (Compute, Storage, Identity)</div>
               <div className="text-neutral-300">🛡️ <strong className="text-white">Cisco Cybersecurity Essentials</strong></div>
@@ -196,7 +197,7 @@ export const InteractiveTerminal = () => {
           <div className="space-y-1 text-xs sm:text-sm text-neutral-200 bg-[#0a0a0a] p-3 rounded-lg border border-neutral-800">
             <p className="font-semibold text-white">Ready to Deliver Immediate Value</p>
             <p className="text-xs text-neutral-400">
-              Proven ability to ship end-to-end products from scratch (e.g. Knolink, e-commerce platforms), write maintainable TypeScript/Python/C#, integrate vector databases and LLMs, and collaborate with high engineering rigor.
+              Proven ability to ship end-to-end products from scratch (e.g. Knolink, Apolemia, e-commerce platforms), build data pipelines and skills taxonomies in industry, write maintainable TypeScript/Python/SQL, integrate LLMs and RAG, and collaborate with high engineering rigor.
             </p>
           </div>
         );
@@ -268,7 +269,6 @@ export const InteractiveTerminal = () => {
 
         <div className="flex items-center space-x-3 text-xs">
           <span className="hidden sm:inline-flex items-center gap-1 text-[11px] text-neutral-300 bg-neutral-900 px-2 py-0.5 rounded border border-neutral-800">
-            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping" />
             Node Ready
           </span>
           <button

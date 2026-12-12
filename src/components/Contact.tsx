@@ -2,18 +2,18 @@ import { useState } from "react";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
 import { Textarea } from "./ui/textarea";
-import { 
-  Mail, 
-  Phone, 
-  MapPin, 
-  Send, 
-  Github, 
-  Linkedin, 
-  Copy, 
-  Check, 
-  MessageSquare, 
+import {
+  Mail,
+  Phone,
+  MapPin,
+  Send,
+  Github,
+  Linkedin,
+  Copy,
+  Check,
+  MessageSquare,
   Terminal,
-  ExternalLink 
+  ExternalLink
 } from "lucide-react";
 import { useToast } from "../hooks/use-toast";
 
@@ -98,7 +98,6 @@ const Contact = () => {
                   Engineering Availability
                 </span>
                 <span className="flex items-center gap-1.5 text-xs text-neutral-300 font-mono">
-                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
                   Available Now
                 </span>
               </div>

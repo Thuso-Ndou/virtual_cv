@@ -1,7 +1,8 @@
 import { Button } from "./ui/button";
-import { ArrowDown, Github, Linkedin, Layers, Code2, Database, ExternalLink, GraduationCap } from "lucide-react";
+import { ArrowDown, Github, Linkedin, Layers, Code2, Database, ExternalLink, GraduationCap, Network } from "lucide-react";
 import { Avatar, AvatarImage, AvatarFallback } from "./ui/avatar";
 import { InteractiveTerminal } from "./InteractiveTerminal";
+import avatarImg from "../assets/avatar.jpg";
 
 const Hero = () => {
   const scrollToSection = (sectionId: string) => {
@@ -21,35 +22,36 @@ const Hero = () => {
           <div className="lg:col-span-7 space-y-6 text-left">
             {/* Status Pill */}
             <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-neutral-900 border border-neutral-800 text-xs font-mono">
-              <span className="flex h-2 w-2 relative">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-              </span>
-              <span className="text-neutral-300">Software Engineer & Systems Architect</span>
+              <span className="text-neutral-300">Data Engineer @ Wits Enterprise</span>
               <span className="text-neutral-600">/</span>
               <span className="text-white font-medium">Founder of Knolink</span>
             </div>
 
             {/* Avatar + Main Headline */}
             <div className="space-y-3">
-              <div className="flex items-center gap-4 sm:gap-5">
-                <Avatar className="w-16 h-16 sm:w-20 sm:h-20 border-2 border-neutral-800 shadow-2xl shrink-0">
-                  <AvatarImage src="/avatar-logo.ico" alt="Thuso Ndou" />
-                  <AvatarFallback className="text-lg font-bold bg-neutral-900 text-white">TN</AvatarFallback>
+              <div className="flex items-center gap-5 sm:gap-6">
+                <Avatar className="w-24 h-24 sm:w-28 sm:h-28 lg:w-32 lg:h-32 border-2 border-neutral-600 ring-4 ring-neutral-900/90 shadow-2xl shrink-0">
+                  <AvatarImage
+                    src={avatarImg}
+                    alt="Thuso Ndou"
+                    className="object-cover object-top"
+                  />
+                  <AvatarFallback className="text-xl font-bold bg-neutral-900 text-white">TN</AvatarFallback>
                 </Avatar>
                 <div>
                   <h1 className="text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold tracking-tight text-white">
                     Thuso Ndou
                   </h1>
                   <p className="text-xs sm:text-sm font-mono text-neutral-400 mt-0.5">
-                    Software Engineering • AI Systems • Data Science
+                    Data Engineering • Software Engineering • AI Systems
                   </p>
                 </div>
               </div>
 
               <div className="space-y-2 pt-1 max-w-2xl">
                 <p className="text-sm sm:text-base text-neutral-300 leading-relaxed font-normal">
-                  I build software systems at the intersection of software engineering, artificial intelligence, and cloud infrastructure. As Founder &amp; Software Developer at{" "}
+                  I build data and software systems at the intersection of data engineering, artificial intelligence, and cloud infrastructure. As a{" "}
+                  <span className="text-white">Data Engineer at Wits Enterprise</span>, I work on the Dark Room projects, a Wits × merSETA partnership, building skills-mapping taxonomies with ESCO and OFO. As Founder &amp; Software Developer at{" "}
                   <a
                     href="https://knolink.co.za"
                     target="_blank"
@@ -58,7 +60,7 @@ const Hero = () => {
                   >
                     Knolink
                   </a>
-                  , I design and build systems for machine intelligence including{" "}
+                  , I build{" "}
                   <a
                     href="https://apolemia.knolink.co.za"
                     target="_blank"
@@ -67,28 +69,19 @@ const Hero = () => {
                   >
                     Apolemia
                   </a>{" "}
-                  (inference infrastructure),{" "}
+                  (a backend &amp; AI platform for Postgres, auth, storage, and RAG) and{" "}
                   <a
-                    href="https://entropy.knolink.co.za"
+                    href="https://soma.knolink.co.za"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-white hover:text-neutral-300 transition-colors"
                   >
-                    Entropy
+                    Soma
                   </a>{" "}
-                  (developer IDE &amp; tooling), and{" "}
-                  <a
-                    href="https://praxis.knolink.co.za"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-white hover:text-neutral-300 transition-colors"
-                  >
-                    Praxis
-                  </a>{" "}
-                  (reinforcement learning environments).
+                  (developer IDE &amp; tooling).
                 </p>
                 <p className="text-xs sm:text-sm text-neutral-400 font-mono">
-                  BSc (Hons) Data Science — Eduvos (in progress) • BSc IT — North-West University (graduate)
+                  BSc IT, North-West University (graduate) • BSc (Hons) Data Science, Eduvos (incomplete)
                 </p>
               </div>
             </div>
@@ -153,14 +146,14 @@ const Hero = () => {
         </div>
 
         {/* Bottom Horizontal Engineering Stat Bar */}
-        <div className="pt-8 border-t border-neutral-800 grid grid-cols-2 lg:grid-cols-4 gap-4 text-left">
+        <div className="pt-8 border-t border-neutral-800 grid grid-cols-1 sm:grid-cols-3 gap-4 text-left">
           <div className="p-4 rounded-xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-colors">
             <div className="flex items-center gap-2 text-white mb-1 font-mono">
-              <Code2 className="w-4 h-4 text-neutral-400" />
-              <span className="text-xl font-bold text-white">30+</span>
+              <Network className="w-4 h-4 text-neutral-400" />
+              <span className="text-xl font-bold text-white">ESCO × OFO</span>
             </div>
-            <p className="text-xs font-semibold text-neutral-300">Shipped Projects</p>
-            <p className="text-[11px] text-neutral-500 font-mono">React, Node, TypeScript, Rust</p>
+            <p className="text-xs font-semibold text-neutral-300">Data Engineer @ Wits Enterprise</p>
+            <p className="text-[11px] text-neutral-500 font-mono">Skills Taxonomies • Wits × merSETA</p>
           </div>
 
           <div className="p-4 rounded-xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-colors">
@@ -169,16 +162,7 @@ const Hero = () => {
               <span className="text-xl font-bold text-white">AI + Cloud</span>
             </div>
             <p className="text-xs font-semibold text-neutral-300">AI &amp; Cloud Systems</p>
-            <p className="text-[11px] text-neutral-500 font-mono">Azure &bull; Pinecone &bull; OpenAI</p>
-          </div>
-
-          <div className="p-4 rounded-xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-colors">
-            <div className="flex items-center gap-2 text-white mb-1 font-mono">
-              <GraduationCap className="w-4 h-4 text-neutral-400" />
-              <span className="text-xl font-bold text-white">BSc Hons</span>
-            </div>
-            <p className="text-xs font-semibold text-neutral-300">Data Science @ Eduvos</p>
-            <p className="text-[11px] text-neutral-500 font-mono">Machine Learning & Analytics</p>
+            <p className="text-[11px] text-neutral-500 font-mono">Azure &bull; Postgres &bull; OpenAI</p>
           </div>
 
           <div className="p-4 rounded-xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-colors">
@@ -187,7 +171,7 @@ const Hero = () => {
               <span className="text-xl font-bold text-white">BSc IT</span>
             </div>
             <p className="text-xs font-semibold text-neutral-300">North-West University</p>
-            <p className="text-[11px] text-neutral-500 font-mono">Algorithms, OOP, Cloud Compute</p>
+            <p className="text-[11px] text-neutral-500 font-mono">+ Data Science Honours coursework</p>
           </div>
         </div>
 

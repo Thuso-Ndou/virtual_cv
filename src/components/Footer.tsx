@@ -14,22 +14,12 @@ export const Footer = () => {
             <div className="flex items-center justify-center md:justify-start gap-2 text-white font-bold font-display text-base">
               <span>Thuso Ndou</span>
               <span className="text-[10px] font-mono font-normal px-2 py-0.5 rounded bg-neutral-900 border border-neutral-800 text-neutral-300">
-                Software Engineer
+                Data Engineer & Founder
               </span>
             </div>
             <p className="text-xs text-neutral-400">
-              Architect & Founder of <a href="https://knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 underline font-medium">Knolink</a>. BSc (Hons) Data Science @ Eduvos | BSc IT @ NWU.
+              Data Engineer @ Wits Enterprise • Founder of <a href="https://knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 underline font-medium">Knolink</a> • BSc IT @ NWU.
             </p>
-          </div>
-
-          {/* System Health / Status Beacon */}
-          <div className="flex items-center gap-4 bg-neutral-900 px-4 py-2 rounded-xl border border-neutral-800">
-            <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span className="text-neutral-300 text-[11px]">Knolink Ecosystem: Online</span>
-            </div>
-            <span className="text-neutral-700">|</span>
-            <span className="text-neutral-400 text-[11px]">Build: Production</span>
           </div>
 
           {/* Social & Back to Top */}

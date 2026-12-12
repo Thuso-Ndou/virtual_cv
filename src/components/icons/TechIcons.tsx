@@ -216,7 +216,7 @@ export const ApolemiaIcon: React.FC<IconProps> = ({ className = "w-5 h-5", size 
   </svg>
 );
 
-export const EntropyIcon: React.FC<IconProps> = ({ className = "w-5 h-5", size = 20, ...props }) => (
+export const SomaIcon: React.FC<IconProps> = ({ className = "w-5 h-5", size = 20, ...props }) => (
   <svg width={size} height={size} viewBox="0 0 100 100" fill="none" className={className} {...props}>
     <rect width="100" height="100" rx="20" fill="#031526"/>
     <path d="M35 25L15 50L35 75" stroke="#0082E6" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round"/>

@@ -1,17 +1,15 @@
 import { useState } from "react";
-import { 
-  ExternalLink, 
-  Layers, 
-  CheckCircle2, 
+import {
+  ExternalLink,
+  Layers,
+  CheckCircle2,
   Terminal,
   Cpu
 } from "lucide-react";
 import { Button } from "./ui/button";
 import {
-  KnolinkIcon,
   ApolemiaIcon,
-  EntropyIcon,
-  PraxisIcon
+  SomaIcon,
 } from "./icons/TechIcons";
 
 export const KnolinkSpotlight = () => {
@@ -21,35 +19,24 @@ export const KnolinkSpotlight = () => {
     {
       id: "apolemia",
       name: "APOLEMIA",
-      category: "Inference Infrastructure",
-      tagline: "AI inference infrastructure for multi-agent serving.",
-      description: "An inference runtime designed for model serving and dynamic KV-cache reuse. Built to study how inference compute can be effectively distributed across specialized hardware.",
+      category: "Backend & AI Platform",
+      tagline: "The Understory backend platform: a console that reads like a field guide.",
+      description: "A backend-as-a-service console for managed Postgres, authentication, object storage, realtime streams, and an AI Gateway with AI Endpoints and RAG Knowledge Bases. Every service, state, and migration is explained in plain language, with the raw SQL and technical truth one click away.",
       url: "https://apolemia.knolink.co.za",
       domain: "apolemia.knolink.co.za",
       icon: ApolemiaIcon,
-      metrics: "KV-cache reuse & sparse parameter routing",
+      metrics: "Postgres 16 · AI Gateway · RAG",
     },
     {
-      id: "entropy",
-      name: "ENTROPY",
+      id: "soma",
+      name: "SOMA",
       category: "Developer IDE & Tooling",
       tagline: "Developer IDE with compiler intelligence and AST parsing.",
       description: "A browser-native developer workspace integrating model intelligence directly into the development workflow. Studies how AI can maintain deep context across complex codebases through AST analysis.",
-      url: "https://entropy.knolink.co.za",
-      domain: "entropy.knolink.co.za",
-      icon: EntropyIcon,
+      url: "https://soma.knolink.co.za",
+      domain: "soma.knolink.co.za",
+      icon: SomaIcon,
       metrics: "AST parsing & WebAssembly sandboxing",
-    },
-    {
-      id: "praxis",
-      name: "PRAXIS",
-      category: "Reinforcement Learning",
-      tagline: "Reinforcement learning environments for strategic intelligence.",
-      description: "An experimental reinforcement learning environment studying how strategic behavior emerges through autonomous feedback loops, Monte Carlo Tree Search, and value network training.",
-      url: "https://praxis.knolink.co.za",
-      domain: "praxis.knolink.co.za",
-      icon: PraxisIcon,
-      metrics: "MCTS rollouts & self-play convergence",
     },
   ];
 
@@ -57,38 +44,33 @@ export const KnolinkSpotlight = () => {
     {
       num: "01",
       title: "How They Learn",
-      desc: "Active data capture, reinforcement feedback loops, dynamic self-play cycles, and optimized dataset ingestion channels.",
+      desc: "Data engineering pipelines, structured taxonomies, document ingestion, and embedding generation that turn raw data into usable knowledge.",
     },
     {
       num: "02",
       title: "How They Reason",
-      desc: "Multi-agent orchestration protocols, deep tree search algorithms, memory retrieval mechanisms, and state space planning.",
+      desc: "Retrieval-augmented generation, Knowledge Bases grounded in your documents, semantic vector search, and memory retrieval mechanisms.",
     },
     {
       num: "03",
       title: "How They Operate",
-      desc: "Predictive memory constraints, active inference runtimes (Apolemia), hardware execution bounds, and edge compilation.",
+      desc: "Managed Postgres, authentication, object storage, realtime streams, and an AI Gateway: the backend ground products grow from (Apolemia).",
     },
     {
       num: "04",
       title: "How They Reach the World",
-      desc: "Programmable endpoints, isolated sandbox runtimes, security gateways, and context-rich developer integrations (Entropy).",
+      desc: "Programmable endpoints, isolated sandbox runtimes, security gateways, and context-rich developer integrations (Soma).",
     },
   ];
 
   const researchStreams = [
     {
-      code: "PRAXIS RL",
-      question: "“How do autonomous agents learn useful strategic behavior?”",
-      detail: "Studying self-play loops, deep Monte Carlo Tree Search rollouts, and value network convergence in competitive environments.",
+      code: "APOLEMIA",
+      question: "“Can a backend console be powerful and still readable on day one?”",
+      detail: "Plain-language migration letters, one concept per screen, ambient health signals, and an AI Seedling that drafts changes but never mutates state silently.",
     },
     {
-      code: "APOLEMIA RUNTIME",
-      question: "“How should inference compute be distributed across sparse hardware?”",
-      detail: "Researching dynamic sparse parameter routing, KV-cache retention fabrics, and hardware enclave containment.",
-    },
-    {
-      code: "ENTROPY IDE",
+      code: "SOMA IDE",
       question: "“How can models maintain deep context across complex codebases?”",
       detail: "Parsing hierarchical abstract syntax trees, synthesizing dependency contracts, and testing patches in WebAssembly sandboxes.",
     },
@@ -109,7 +91,7 @@ export const KnolinkSpotlight = () => {
           </h2>
 
           <p className="text-sm sm:text-base text-neutral-300 max-w-3xl mx-auto leading-relaxed">
-            “Intelligence is a systems problem.” At Knolink, Thuso Ndou engineers high-performance inference runtimes with <a href="https://apolemia.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Apolemia</a>, context-aware developer workspaces with <a href="https://entropy.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Entropy</a>, and strategic reinforcement learning environments with <a href="https://praxis.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Praxis</a>.
+            “Intelligence is a systems problem.” At Knolink, Thuso Ndou builds a readable backend &amp; AI platform with <a href="https://apolemia.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Apolemia</a> and context-aware developer workspaces with <a href="https://soma.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Soma</a>.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
@@ -123,8 +105,7 @@ export const KnolinkSpotlight = () => {
               </a>
             </Button>
             <span className="inline-flex items-center gap-1.5 text-xs text-neutral-300 bg-neutral-900 border border-neutral-800 px-3 py-1.5 rounded-xl font-mono">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              3 Core Systems Live
+              2 Core Systems Live
             </span>
           </div>
         </div>
@@ -134,31 +115,28 @@ export const KnolinkSpotlight = () => {
           <div className="inline-flex p-1 rounded-2xl bg-neutral-900 border border-neutral-800">
             <button
               onClick={() => setActiveTab("systems")}
-              className={`px-4 py-2 rounded-xl text-xs font-medium font-mono transition-all ${
-                activeTab === "systems"
+              className={`px-4 py-2 rounded-xl text-xs font-medium font-mono transition-all ${activeTab === "systems"
                   ? "bg-white text-black font-semibold shadow-sm"
                   : "text-neutral-400 hover:text-white"
-              }`}
+                }`}
             >
-              Flagship Systems (03)
+              Flagship Systems (02)
             </button>
             <button
               onClick={() => setActiveTab("thesis")}
-              className={`px-4 py-2 rounded-xl text-xs font-medium font-mono transition-all ${
-                activeTab === "thesis"
+              className={`px-4 py-2 rounded-xl text-xs font-medium font-mono transition-all ${activeTab === "thesis"
                   ? "bg-white text-black font-semibold shadow-sm"
                   : "text-neutral-400 hover:text-white"
-              }`}
+                }`}
             >
               Systems Thesis (4 Layers)
             </button>
             <button
               onClick={() => setActiveTab("research")}
-              className={`px-4 py-2 rounded-xl text-xs font-medium font-mono transition-all ${
-                activeTab === "research"
+              className={`px-4 py-2 rounded-xl text-xs font-medium font-mono transition-all ${activeTab === "research"
                   ? "bg-white text-black font-semibold shadow-sm"
                   : "text-neutral-400 hover:text-white"
-              }`}
+                }`}
             >
               Research Program
             </button>
@@ -167,7 +145,7 @@ export const KnolinkSpotlight = () => {
 
         {/* Dynamic Tab Content */}
         {activeTab === "systems" && (
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 animate-fadeIn">
+          <div className="grid sm:grid-cols-2 gap-5 animate-fadeIn">
             {flagshipSystems.map((sys) => {
               const Icon = sys.icon;
               return (
@@ -223,7 +201,7 @@ export const KnolinkSpotlight = () => {
           <div className="p-6 sm:p-8 rounded-2xl bg-[#0a0a0a] border border-neutral-800 space-y-8 animate-fadeIn">
             <div className="max-w-3xl space-y-2 border-b border-neutral-800 pb-6">
               <span className="text-xs font-mono text-neutral-400 uppercase tracking-widest font-bold">
-                02 — CORE ENGINEERING THESIS
+                02 / CORE ENGINEERING THESIS
               </span>
               <h3 className="text-2xl sm:text-3xl font-display font-bold text-white">
                 “Intelligence is more than a model.”
@@ -259,7 +237,7 @@ export const KnolinkSpotlight = () => {
           <div className="p-6 sm:p-8 rounded-2xl bg-[#0a0a0a] border border-neutral-800 space-y-6 animate-fadeIn">
             <div className="border-b border-neutral-800 pb-4">
               <span className="text-xs font-mono text-neutral-400 uppercase tracking-widest font-bold">
-                04 — RESEARCH PROGRAM
+                04 / RESEARCH PROGRAM
               </span>
               <h3 className="text-xl sm:text-2xl font-display font-bold text-white mt-1">
                 We Build to Learn

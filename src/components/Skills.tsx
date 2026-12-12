@@ -52,7 +52,7 @@ const Skills = () => {
       category: "frontend", 
       level: "Expert", 
       context: "Component composition, custom hooks, state optimization & concurrency", 
-      badge: "Apolemia / Entropy / Knolink",
+      badge: "Apolemia / Soma / Knolink",
       icon: ReactIcon,
     },
     { 
@@ -94,7 +94,7 @@ const Skills = () => {
       category: "backend", 
       level: "Advanced", 
       context: "Memory safety, crates ecosystem, AST parser model & low latency engines", 
-      badge: "Entropy Core",
+      badge: "Soma Core",
       icon: RustIcon,
     },
     { 
@@ -109,8 +109,8 @@ const Skills = () => {
       name: "Python", 
       category: "backend", 
       level: "Advanced", 
-      context: "Data science pipelines, IBM certified, machine learning automation", 
-      badge: "Data Science",
+      context: "Data engineering pipelines, Pandas, IBM certified, ML automation", 
+      badge: "Wits Data Engineering",
       icon: PythonIcon,
     },
     { 
@@ -133,8 +133,8 @@ const Skills = () => {
       name: "SQL & Relational DBs", 
       category: "backend", 
       level: "Advanced", 
-      context: "Schema normalization, indexing, joins, ACID transactions & triggers", 
-      badge: "Relational DB",
+      context: "PostgreSQL, schema normalization, indexing, joins, ACID transactions", 
+      badge: "Apolemia / Wits",
       icon: SqlIcon,
     },
     { 
@@ -259,7 +259,7 @@ const Skills = () => {
             Engineering Tech Matrix
           </h2>
           <p className="text-sm sm:text-base text-neutral-400 max-w-2xl mx-auto font-normal leading-relaxed">
-            Authentic languages, runtimes, vector databases, and cloud systems utilized across Knolink, Apolemia, Entropy, and production platforms.
+            Authentic languages, runtimes, vector databases, and cloud systems utilized across Knolink, Apolemia, Soma, and production platforms.
           </p>
         </div>
 

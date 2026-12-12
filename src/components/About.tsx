@@ -42,7 +42,7 @@ const About = () => {
             About Thuso Ndou
           </h2>
           <p className="text-sm sm:text-base text-neutral-400 max-w-2xl mx-auto font-normal leading-relaxed">
-            A software engineer building at the intersection of software engineering, artificial intelligence, data science, and cloud infrastructure.
+            A data and software engineer building at the intersection of data engineering, artificial intelligence, data science, and cloud infrastructure.
           </p>
         </div>
 
@@ -61,10 +61,13 @@ const About = () => {
                   My development journey started out of a deep fascination with how code turns abstract ideas into working systems. That led me to complete a BSc in Information Technology at North-West University, building a strong foundation in algorithms, object-oriented programming (C#, Java), Python, relational database modeling, and cloud computing (Azure).
                 </p>
                 <p>
-                  I am currently advancing my academic expertise with a BSc (Honours) in Data Science at Eduvos, specializing in machine learning, predictive modeling, and statistical computing.
+                  I furthered my foundation with postgraduate BSc (Honours) in Data Science coursework at Eduvos (incomplete), focusing on machine learning, predictive modeling, and statistical computing.
                 </p>
                 <p>
-                  As Founder &amp; Software Developer at <a href="https://knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Knolink</a>, I design and build systems for machine intelligence including inference infrastructure (<a href="https://apolemia.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Apolemia</a>), developer tooling (<a href="https://entropy.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Entropy</a>), and reinforcement learning environments (<a href="https://praxis.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Praxis</a>).
+                  I currently work as a <span className="text-white">Data Engineer at Wits Enterprise</span> on the Dark Room projects, a partnership between Wits University and merSETA, where I build skills-mapping taxonomies that link occupations, skills, and qualifications using the ESCO and OFO frameworks.
+                </p>
+                <p>
+                  As Founder &amp; Software Developer at <a href="https://knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Knolink</a>, I also build <a href="https://apolemia.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Apolemia</a>, a backend &amp; AI platform for managed Postgres, auth, storage, and RAG knowledge bases, and <a href="https://soma.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Soma</a>, a developer IDE &amp; tooling platform.
                 </p>
                 <p>
                   I hold professional credentials in IBM Data Science, Microsoft Azure Cloud Fundamentals, and Cisco Cybersecurity Essentials.
@@ -73,7 +76,10 @@ const About = () => {
 
               <div className="pt-4 border-t border-neutral-800 flex flex-wrap gap-2 text-xs">
                 <span className="px-3 py-1 rounded-full bg-neutral-900 border border-neutral-800 text-neutral-300 font-mono">
-                  ✓ Data Science Honours (in progress)
+                  ✓ Data Engineer @ Wits Enterprise
+                </span>
+                <span className="px-3 py-1 rounded-full bg-neutral-900 border border-neutral-800 text-neutral-300 font-mono">
+                  ✓ BSc IT Graduate (NWU)
                 </span>
                 <span className="px-3 py-1 rounded-full bg-neutral-900 border border-neutral-800 text-neutral-300 font-mono">
                   ✓ AI Systems & Cloud
@@ -99,20 +105,20 @@ const About = () => {
               <div className="space-y-4 text-xs sm:text-sm">
                 <div className="p-3.5 rounded-xl bg-black border border-neutral-800 space-y-1">
                   <div className="flex items-center justify-between">
-                    <span className="font-semibold text-white">BSc (Honours) in Data Science</span>
-                    <span className="text-[11px] font-mono text-neutral-300 bg-neutral-900 px-2 py-0.5 rounded border border-neutral-800">In Progress</span>
-                  </div>
-                  <p className="text-neutral-400 text-xs">Eduvos</p>
-                  <p className="text-neutral-500 text-[11px]">Machine Learning, Statistical Modeling, Big Data Systems</p>
-                </div>
-
-                <div className="p-3.5 rounded-xl bg-black border border-neutral-800 space-y-1">
-                  <div className="flex items-center justify-between">
                     <span className="font-semibold text-white">BSc in Information Technology</span>
                     <span className="text-[11px] font-mono text-neutral-300 bg-neutral-900 px-2 py-0.5 rounded border border-neutral-800">Graduated</span>
                   </div>
                   <p className="text-neutral-400 text-xs">North-West University (NWU)</p>
                   <p className="text-neutral-500 text-[11px]">Object-Oriented Programming, Data Structures, DB Systems</p>
+                </div>
+
+                <div className="p-3.5 rounded-xl bg-black border border-neutral-800 space-y-1">
+                  <div className="flex items-center justify-between">
+                    <span className="font-semibold text-white">BSc (Honours) in Data Science</span>
+                    <span className="text-[11px] font-mono text-neutral-400 bg-neutral-900 px-2 py-0.5 rounded border border-neutral-800">Incomplete</span>
+                  </div>
+                  <p className="text-neutral-400 text-xs">Eduvos</p>
+                  <p className="text-neutral-500 text-[11px]">Machine Learning, Statistical Modeling, Big Data Systems</p>
                 </div>
 
                 <div className="p-3.5 rounded-xl bg-black border border-neutral-800 space-y-1">

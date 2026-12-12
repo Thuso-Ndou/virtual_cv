@@ -1,11 +1,11 @@
-import { GraduationCap, Award, Briefcase, Calendar, CheckCircle2, ShieldCheck, Terminal } from "lucide-react";
+import { GraduationCap, Briefcase, Calendar, CheckCircle2, ShieldCheck, Database } from "lucide-react";
 import { AzureIcon, PythonIcon } from "./icons/TechIcons";
 
 interface Milestone {
   year: string;
   role: string;
   organization: string;
-  category: "Leadership / Building" | "Degree" | "Certification";
+  category: "Professional Experience" | "Leadership / Building" | "Degree" | "Certification";
   description: string;
   details: string[];
   icon: React.ComponentType<{ className?: string; size?: number | string }>;
@@ -14,11 +14,25 @@ interface Milestone {
 export const ExperienceTimeline = () => {
   const milestones: Milestone[] = [
     {
-      year: "2025 — Present",
-      role: "BSc (Honours) in Data Science",
+      year: "Nov 2026 - Present",
+      role: "Data Engineer",
+      organization: "Wits Enterprise · Dark Room Projects (Wits × merSETA)",
+      category: "Professional Experience",
+      description: "Data Engineer on the Dark Room projects, a partnership between Wits University and merSETA. Building skills-mapping taxonomies that connect occupations, skills, and qualifications using the ESCO (European Skills, Competences, Qualifications and Occupations) framework and South Africa's OFO (Organising Framework for Occupations).",
+      details: [
+        "Designing data pipelines that ingest, clean, and normalise ESCO and OFO occupational and skills datasets",
+        "Mapping ESCO skills and competences to OFO occupations to build a unified skills taxonomy",
+        "Modelling occupation-skill relationships to support skills-gap analysis for the merSETA sector",
+        "Working with researchers and stakeholders across the Wits × merSETA partnership",
+      ],
+      icon: Database,
+    },
+    {
+      year: "2025 (Incomplete)",
+      role: "BSc (Honours) in Data Science (Incomplete)",
       organization: "Eduvos",
       category: "Degree",
-      description: "Postgraduate specialization in machine learning algorithms, statistical computing, predictive modeling, and large-scale data architectures to build intelligent software systems.",
+      description: "Completed postgraduate coursework in machine learning algorithms, statistical computing, predictive modeling, and large-scale data architectures.",
       details: [
         "Advanced predictive analytics and machine learning algorithm design",
         "Statistical computing and big data engineering architectures",
@@ -27,7 +41,7 @@ export const ExperienceTimeline = () => {
       icon: GraduationCap,
     },
     {
-      year: "Jul 2025 — Present",
+      year: "Jul 2025 - Present",
       role: "Founder & Software Developer",
       organization: "Knolink (knolink.co.za)",
       category: "Leadership / Building",
@@ -41,7 +55,7 @@ export const ExperienceTimeline = () => {
       icon: Briefcase,
     },
     {
-      year: "Mar 2024 — Jun 2025",
+      year: "Mar 2024 - Jun 2025",
       role: "Developer",
       organization: "BlueGrid Digitals",
       category: "Leadership / Building",
@@ -117,7 +131,7 @@ export const ExperienceTimeline = () => {
             Education & Experience
           </h2>
           <p className="text-sm sm:text-base text-neutral-400 max-w-2xl mx-auto font-normal leading-relaxed">
-            A track record of continuous learning, certified cloud & security expertise, and independent system building.
+            Industry data engineering, independent system building, continuous learning, and certified cloud & security expertise.
           </p>
         </div>
 

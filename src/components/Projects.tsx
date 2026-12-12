@@ -31,13 +31,15 @@ import {
   FirebaseIcon,
   KnolinkIcon,
   ApolemiaIcon,
-  EntropyIcon,
+  SomaIcon,
   RootsButcheryIcon,
   Dec2BinIcon,
   RudmakIcon,
   CSSIcon,
   HTMLIcon,
-  JavaScriptIcon
+  JavaScriptIcon,
+  SqlIcon,
+  AzureIcon
 } from "./icons/TechIcons";
 
 interface Project {
@@ -67,12 +69,12 @@ const Projects = () => {
       title: "Knolink Machine Intelligence Suite",
       category: "AI & Systems",
       subtitle: "Unified AI Infrastructure for Multi-Agent Inference",
-      description: "Unified AI infrastructure for multi-agent inference, coordinating inference runtimes, vector retrieval, and autonomous reinforcement learning across specialized compute nodes. Designed and built end-to-end as Founder & Software Developer.",
+      description: "Unified AI infrastructure for academic research workflows, combining vector retrieval, LLM integrations, and cloud services under one platform. Designed and built end-to-end as Founder & Software Developer.",
       architectureHighlights: [
         "Vector retrieval pipeline with Pinecone & OpenAI embeddings for semantic search",
-        "Coordinates Apolemia, Entropy, and Praxis runtimes under a single platform",
+        "Umbrella for the Apolemia backend platform and the Soma developer IDE",
         "Secure authentication, data validation, and cloud deployment via Microsoft Azure",
-        "Full product lifecycle — ideation, development, deployment, and user onboarding",
+        "Full product lifecycle: ideation, development, deployment, and user onboarding",
       ],
       techStack: [
         { name: "React 18", icon: ReactIcon },
@@ -92,34 +94,35 @@ const Projects = () => {
     },
     {
       id: 2,
-      title: "Apolemia — Inference Infrastructure",
+      title: "Apolemia: Backend & AI Platform",
       category: "AI & Systems",
-      subtitle: "AI Inference Runtime for Multi-Agent Model Serving",
-      description: "An inference runtime designed for model serving and dynamic KV-cache reuse. Researches how inference compute can be effectively distributed across specialized hardware nodes.",
+      subtitle: "The Understory Backend Platform: a Console That Reads Like a Field Guide",
+      description: "A backend-as-a-service console offering managed PostgreSQL 16, authentication, object storage, realtime streams, and an AI Gateway with saved-prompt AI Endpoints and RAG Knowledge Bases. Every service, error, and migration is written in plain language, with raw SQL and payloads one click beneath the fold.",
       architectureHighlights: [
-        "Dynamic KV-cache reuse to reduce inference latency",
-        "Sparse parameter routing for compute-efficient execution",
-        "WebSocket and Server-Sent Events (SSE) token streaming",
-        "Hardware-isolated memory containment for secure workloads",
+        "Managed PostgreSQL 16 databases on Azure with PgBouncer pooling and plain-English migration previews",
+        "AI Gateway, AI Endpoints (prompts as HTTP APIs) and Knowledge Bases for grounded RAG answers",
+        "Supabase auth, Azure Blob object storage, API keys & secrets, realtime streams and readable system logs",
+        "GitHub-connected deployments to Azure App Service and ZAR subscription billing via Paystack webhooks",
       ],
       techStack: [
+        { name: "Next.js 16", icon: NextJsIcon },
         { name: "TypeScript", icon: TypeScriptIcon },
-        { name: "Python", icon: PythonIcon },
-        { name: "React", icon: ReactIcon },
-        { name: "Node.js", icon: NodeIcon },
+        { name: "PostgreSQL", icon: SqlIcon },
+        { name: "Azure", icon: AzureIcon },
+        { name: "MongoDB", icon: MongoDbIcon },
         { name: "Tailwind", icon: TailwindIcon },
       ],
       liveUrl: "https://apolemia.knolink.co.za",
       featured: true,
       status: "Active Development",
-      telemetry: { label: "Focus", value: "Inference Routing" },
+      telemetry: { label: "Services", value: "Postgres · Auth · Storage · AI" },
       badgeColor: "text-neutral-300 bg-neutral-900 border-neutral-800",
       borderAccent: "border-neutral-800 hover:border-neutral-600",
       systemIcon: ApolemiaIcon,
     },
     {
       id: 3,
-      title: "Entropy — Developer IDE & Tooling",
+      title: "Soma: Developer IDE & Tooling",
       category: "AI & Systems",
       subtitle: "Browser-Native Developer Workspace with Compiler Intelligence",
       description: "A developer IDE integrating AI model intelligence directly into the development workflow. Studies how AI systems can maintain deep context across codebases through AST analysis and intelligent tooling.",
@@ -136,13 +139,13 @@ const Projects = () => {
         { name: "WebAssembly", icon: WasmIcon },
         { name: "Tailwind", icon: TailwindIcon },
       ],
-      liveUrl: "https://entropy.knolink.co.za",
+      liveUrl: "https://soma.knolink.co.za",
       featured: true,
       status: "Active Development",
       telemetry: { label: "Focus", value: "AST + Compiler AI" },
       badgeColor: "text-neutral-300 bg-neutral-900 border-neutral-800",
       borderAccent: "border-neutral-800 hover:border-neutral-600",
-      systemIcon: EntropyIcon,
+      systemIcon: SomaIcon,
     },
     {
       id: 4,
@@ -243,7 +246,7 @@ const Projects = () => {
             Featured Engineered Projects
           </h2>
           <p className="section-subtitle">
-            A curated portfolio of full-stack platforms, machine intelligence runtimes, IDE compilers, and algorithms built with production engineering rigor.
+            A curated portfolio of full-stack platforms, backend & AI infrastructure, IDE compilers, and algorithms built with production engineering rigor.
           </p>
         </div>
 
@@ -405,10 +408,10 @@ const Projects = () => {
             <Terminal className="w-5 h-5" />
           </div>
           <h3 className="text-xl sm:text-2xl font-display font-bold text-white">
-            Explore 30+ Production Builds & Repositories
+            Explore Production Builds & Repositories
           </h3>
           <p className="text-xs sm:text-sm text-neutral-400 max-w-2xl mx-auto">
-            My GitHub archive contains over 30 full-stack applications, data science notebooks, AI vector experiments, and algorithmic utilities.
+            My GitHub archive contains full-stack applications, data engineering pipelines, AI systems, and algorithmic utilities.
           </p>
           <div className="pt-2">
             <Button
