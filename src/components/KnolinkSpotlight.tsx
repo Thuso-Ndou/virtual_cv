@@ -77,8 +77,8 @@ export const KnolinkSpotlight = () => {
   ];
 
   return (
-    <section id="knolink" className="py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden bg-black">
-      <div className="max-w-6xl mx-auto relative z-10 space-y-12">
+    <section id="knolink" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden bg-black scroll-mt-16">
+      <div className="max-w-6xl mx-auto relative z-10 space-y-8 sm:space-y-12">
         {/* Section Header */}
         <div className="text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-neutral-900 border border-neutral-800 text-neutral-300 text-xs font-mono">
@@ -112,46 +112,49 @@ export const KnolinkSpotlight = () => {
 
         {/* Tab Selector */}
         <div className="flex justify-center">
-          <div className="inline-flex p-1 rounded-2xl bg-neutral-900 border border-neutral-800">
+          <div className="grid grid-cols-3 sm:inline-flex w-full sm:w-auto p-1 rounded-2xl bg-neutral-900 border border-neutral-800 gap-1 sm:gap-0">
             <button
               onClick={() => setActiveTab("systems")}
-              className={`px-4 py-2 rounded-xl text-xs font-medium font-mono transition-all ${activeTab === "systems"
+              className={`px-2 sm:px-4 py-2.5 sm:py-2 rounded-xl text-[11px] sm:text-xs font-medium font-mono transition-all ${activeTab === "systems"
                   ? "bg-white text-black font-semibold shadow-sm"
                   : "text-neutral-400 hover:text-white"
                 }`}
             >
-              Flagship Systems (02)
+              <span className="sm:hidden">Systems (02)</span>
+              <span className="hidden sm:inline">Flagship Systems (02)</span>
             </button>
             <button
               onClick={() => setActiveTab("thesis")}
-              className={`px-4 py-2 rounded-xl text-xs font-medium font-mono transition-all ${activeTab === "thesis"
+              className={`px-2 sm:px-4 py-2.5 sm:py-2 rounded-xl text-[11px] sm:text-xs font-medium font-mono transition-all ${activeTab === "thesis"
                   ? "bg-white text-black font-semibold shadow-sm"
                   : "text-neutral-400 hover:text-white"
                 }`}
             >
-              Systems Thesis (4 Layers)
+              <span className="sm:hidden">Thesis (4)</span>
+              <span className="hidden sm:inline">Systems Thesis (4 Layers)</span>
             </button>
             <button
               onClick={() => setActiveTab("research")}
-              className={`px-4 py-2 rounded-xl text-xs font-medium font-mono transition-all ${activeTab === "research"
+              className={`px-2 sm:px-4 py-2.5 sm:py-2 rounded-xl text-[11px] sm:text-xs font-medium font-mono transition-all ${activeTab === "research"
                   ? "bg-white text-black font-semibold shadow-sm"
                   : "text-neutral-400 hover:text-white"
                 }`}
             >
-              Research Program
+              <span className="sm:hidden">Research</span>
+              <span className="hidden sm:inline">Research Program</span>
             </button>
           </div>
         </div>
 
         {/* Dynamic Tab Content */}
         {activeTab === "systems" && (
-          <div className="grid sm:grid-cols-2 gap-5 animate-fadeIn">
+          <div className="grid sm:grid-cols-2 gap-4 sm:gap-5 animate-fadeIn">
             {flagshipSystems.map((sys) => {
               const Icon = sys.icon;
               return (
                 <div
                   key={sys.id}
-                  className="p-6 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-all flex flex-col justify-between group shadow-xl"
+                  className="p-5 sm:p-6 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-all flex flex-col justify-between group shadow-xl"
                 >
                   <div className="space-y-4">
                     <div className="flex items-center justify-between">
@@ -178,16 +181,16 @@ export const KnolinkSpotlight = () => {
                   </div>
 
                   <div className="pt-4 mt-5 border-t border-neutral-800 space-y-2">
-                    <div className="flex items-center justify-between text-[11px] font-mono">
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[11px] font-mono">
                       <span className="text-neutral-400">{sys.metrics}</span>
                       <a
                         href={sys.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-white hover:underline flex items-center gap-1 font-semibold"
+                        className="text-white hover:underline flex items-center gap-1 font-semibold shrink-0"
                       >
                         <span>{sys.domain}</span>
-                        <ExternalLink className="w-3 h-3 text-white" />
+                        <ExternalLink className="w-3 h-3 text-white shrink-0" />
                       </a>
                     </div>
                   </div>

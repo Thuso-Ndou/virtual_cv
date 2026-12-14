@@ -234,8 +234,8 @@ const Projects = () => {
     : projects.filter((p) => p.category === filter);
 
   return (
-    <section id="projects" className="py-24 px-4 sm:px-6 lg:px-8 relative bg-black border-t border-neutral-800">
-      <div className="max-w-6xl mx-auto space-y-12">
+    <section id="projects" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 relative bg-black border-t border-neutral-800 scroll-mt-16">
+      <div className="max-w-6xl mx-auto space-y-8 sm:space-y-12">
         {/* Section Header */}
         <div className="text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-neutral-900 border border-neutral-800 text-neutral-300 text-xs font-mono">
@@ -251,13 +251,13 @@ const Projects = () => {
         </div>
 
         {/* Category Filters */}
-        <div className="flex justify-center overflow-x-auto pb-2 scrollbar-none">
+        <div className="flex justify-start sm:justify-center overflow-x-auto pb-2 scrollbar-none -mx-4 px-4 sm:mx-0 sm:px-0">
           <div className="inline-flex p-1.5 rounded-2xl bg-neutral-900 border border-neutral-800 backdrop-blur-md">
             {categories.map((cat) => (
               <button
                 key={cat}
                 onClick={() => setFilter(cat)}
-                className={`px-4 py-2 rounded-xl text-xs font-medium font-mono transition-all whitespace-nowrap ${filter === cat
+                className={`px-3.5 sm:px-4 py-2.5 sm:py-2 rounded-xl text-xs font-medium font-mono transition-all whitespace-nowrap shrink-0 ${filter === cat
                   ? "bg-white text-black font-semibold shadow-md"
                   : "text-neutral-400 hover:text-white"
                   }`}
@@ -269,26 +269,26 @@ const Projects = () => {
         </div>
 
         {/* Projects Showcase Cards */}
-        <div className="grid lg:grid-cols-2 gap-6">
+        <div className="grid lg:grid-cols-2 gap-5 sm:gap-6">
           {filteredProjects.map((project) => {
             const SystemIcon = project.systemIcon;
             return (
               <div
                 key={project.id}
-                className="p-6 sm:p-8 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-all duration-300 flex flex-col justify-between group shadow-xl"
+                className="p-5 sm:p-8 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-all duration-300 flex flex-col justify-between group shadow-xl"
               >
-                <div className="space-y-5">
+                <div className="space-y-4 sm:space-y-5">
                   {/* Top Metadata Header */}
-                  <div className="flex items-start justify-between gap-4">
-                    <div className="flex items-center gap-3">
-                      <div className="p-2.5 rounded-xl bg-neutral-900 border border-neutral-800 text-white group-hover:scale-105 transition-transform">
+                  <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+                    <div className="flex items-start gap-3 min-w-0">
+                      <div className="p-2.5 rounded-xl bg-neutral-900 border border-neutral-800 text-white group-hover:scale-105 transition-transform shrink-0 mt-0.5">
                         <SystemIcon className="w-5 h-5" />
                       </div>
-                      <div>
-                        <h3 className="text-xl font-bold font-display text-white transition-colors flex items-center gap-2">
-                          {project.title}
+                      <div className="min-w-0">
+                        <h3 className="text-lg sm:text-xl font-bold font-display text-white transition-colors flex flex-wrap items-center gap-2">
+                          <span>{project.title}</span>
                           {project.featured && (
-                            <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-neutral-900 border border-neutral-800 text-neutral-300">
+                            <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-neutral-900 border border-neutral-800 text-neutral-300 shrink-0">
                               Flagship
                             </span>
                           )}
@@ -299,8 +299,8 @@ const Projects = () => {
                       </div>
                     </div>
 
-                    <div className="text-right shrink-0">
-                      <span className={`text-[11px] font-mono px-2.5 py-1 rounded-full border whitespace-nowrap ${project.badgeColor}`}>
+                    <div className="sm:text-right shrink-0">
+                      <span className={`inline-block text-[11px] font-mono px-2.5 py-1 rounded-full border whitespace-nowrap ${project.badgeColor}`}>
                         {project.status}
                       </span>
                     </div>
@@ -355,16 +355,16 @@ const Projects = () => {
                 </div>
 
                 {/* Card Action Buttons */}
-                <div className="pt-6 mt-6 border-t border-neutral-800 flex items-center justify-between gap-3">
-                  <div className="flex items-center gap-2.5">
+                <div className="pt-5 sm:pt-6 mt-5 sm:mt-6 border-t border-neutral-800 flex flex-wrap items-center justify-between gap-3">
+                  <div className="flex flex-wrap items-center gap-2.5">
                     {project.liveUrl && (
                       <Button
                         size="sm"
                         asChild
-                        className="bg-white hover:bg-neutral-200 text-black font-semibold text-xs h-8 px-3.5 rounded-lg shadow-sm"
+                        className="bg-white hover:bg-neutral-200 text-black font-semibold text-xs h-10 sm:h-8 px-4 sm:px-3.5 rounded-xl sm:rounded-lg shadow-sm"
                       >
                         <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
-                          <ExternalLink className="w-3.5 h-3.5 mr-1 text-black" />
+                          <ExternalLink className="w-3.5 h-3.5 mr-1.5 sm:mr-1 text-black" />
                           Live Launch
                         </a>
                       </Button>
@@ -375,10 +375,10 @@ const Projects = () => {
                         size="sm"
                         variant="outline"
                         asChild
-                        className="border-neutral-800 bg-neutral-900 hover:bg-neutral-800 text-white text-xs h-8 px-3.5 rounded-lg hover:border-neutral-700"
+                        className="border-neutral-800 bg-neutral-900 hover:bg-neutral-800 text-white text-xs h-10 sm:h-8 px-4 sm:px-3.5 rounded-xl sm:rounded-lg hover:border-neutral-700"
                       >
                         <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">
-                          <Github className="w-3.5 h-3.5 mr-1" />
+                          <Github className="w-3.5 h-3.5 mr-1.5 sm:mr-1" />
                           Source Code
                         </a>
                       </Button>
@@ -390,7 +390,7 @@ const Projects = () => {
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-xs font-mono text-neutral-400 hover:text-white flex items-center gap-1 transition-colors"
+                      className="hidden sm:flex text-xs font-mono text-neutral-400 hover:text-white items-center gap-1 transition-colors"
                     >
                       <span>Explore System</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />

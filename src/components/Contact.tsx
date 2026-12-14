@@ -72,8 +72,8 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-24 px-4 sm:px-6 lg:px-8 relative bg-black border-t border-neutral-800">
-      <div className="max-w-6xl mx-auto space-y-12 relative z-10">
+    <section id="contact" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 relative bg-black border-t border-neutral-800 scroll-mt-16">
+      <div className="max-w-6xl mx-auto space-y-8 sm:space-y-12 relative z-10">
         {/* Section Header */}
         <div className="text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-neutral-900 border border-neutral-800 text-neutral-300 text-xs font-mono">
@@ -92,8 +92,8 @@ const Contact = () => {
           {/* Left Column: Direct Channels & Status (5 cols) */}
           <div className="lg:col-span-5 space-y-6">
             {/* Availability Monitor Card */}
-            <div className="p-6 rounded-2xl bg-[#0a0a0a] border border-neutral-800 space-y-4 shadow-xl">
-              <div className="flex items-center justify-between">
+            <div className="p-5 sm:p-6 rounded-2xl bg-[#0a0a0a] border border-neutral-800 space-y-4 shadow-xl">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="text-xs font-mono text-neutral-400 uppercase tracking-wider">
                   Engineering Availability
                 </span>
@@ -110,18 +110,18 @@ const Contact = () => {
             </div>
 
             {/* Direct Contact Cards */}
-            <div className="p-6 rounded-2xl bg-[#0a0a0a] border border-neutral-800 space-y-3.5 shadow-xl">
+            <div className="p-5 sm:p-6 rounded-2xl bg-[#0a0a0a] border border-neutral-800 space-y-3.5 shadow-xl">
               <h3 className="text-sm font-semibold font-mono text-neutral-200">
                 Direct Channels
               </h3>
 
               {/* Work Email (Knolink) */}
               <div className="p-3.5 rounded-xl bg-black border border-neutral-800 hover:border-neutral-600 flex items-center justify-between gap-3 group transition-colors">
-                <div className="flex items-center gap-3 overflow-hidden">
+                <div className="flex items-center gap-3 overflow-hidden min-w-0">
                   <div className="p-2 rounded-lg bg-neutral-900 border border-neutral-800 text-white shrink-0">
                     <Mail className="w-4 h-4" />
                   </div>
-                  <div className="overflow-hidden">
+                  <div className="overflow-hidden min-w-0">
                     <p className="text-[10px] font-mono text-neutral-400 uppercase tracking-wider font-semibold">Work / Knolink Email</p>
                     <a
                       href="mailto:thuso@knolink.co.za"
@@ -133,20 +133,21 @@ const Contact = () => {
                 </div>
                 <button
                   onClick={() => handleCopy("thuso@knolink.co.za", "work-email")}
-                  className="p-1.5 rounded-lg bg-neutral-900 border border-neutral-800 hover:border-neutral-600 text-neutral-400 hover:text-white transition-colors shrink-0"
+                  className="p-2.5 sm:p-1.5 rounded-lg bg-neutral-900 border border-neutral-800 hover:border-neutral-600 text-neutral-400 hover:text-white transition-colors shrink-0 active:scale-95"
                   title="Copy work email address"
+                  aria-label="Copy work email address"
                 >
-                  {copiedWorkEmail ? <Check className="w-3.5 h-3.5 text-white" /> : <Copy className="w-3.5 h-3.5" />}
+                  {copiedWorkEmail ? <Check className="w-4 h-4 sm:w-3.5 sm:h-3.5 text-white" /> : <Copy className="w-4 h-4 sm:w-3.5 sm:h-3.5" />}
                 </button>
               </div>
 
               {/* Personal Email */}
               <div className="p-3.5 rounded-xl bg-black border border-neutral-800 hover:border-neutral-600 flex items-center justify-between gap-3 group transition-colors">
-                <div className="flex items-center gap-3 overflow-hidden">
+                <div className="flex items-center gap-3 overflow-hidden min-w-0">
                   <div className="p-2 rounded-lg bg-neutral-900 border border-neutral-800 text-white shrink-0">
                     <Mail className="w-4 h-4" />
                   </div>
-                  <div className="overflow-hidden">
+                  <div className="overflow-hidden min-w-0">
                     <p className="text-[10px] font-mono text-neutral-500 uppercase tracking-wider">Personal / Developer Email</p>
                     <a
                       href="mailto:thusondou30@gmail.com"
@@ -158,20 +159,21 @@ const Contact = () => {
                 </div>
                 <button
                   onClick={() => handleCopy("thusondou30@gmail.com", "personal-email")}
-                  className="p-1.5 rounded-lg bg-neutral-900 border border-neutral-800 hover:border-neutral-600 text-neutral-400 hover:text-white transition-colors shrink-0"
+                  className="p-2.5 sm:p-1.5 rounded-lg bg-neutral-900 border border-neutral-800 hover:border-neutral-600 text-neutral-400 hover:text-white transition-colors shrink-0 active:scale-95"
                   title="Copy personal email address"
+                  aria-label="Copy personal email address"
                 >
-                  {copiedPersonalEmail ? <Check className="w-3.5 h-3.5 text-white" /> : <Copy className="w-3.5 h-3.5" />}
+                  {copiedPersonalEmail ? <Check className="w-4 h-4 sm:w-3.5 sm:h-3.5 text-white" /> : <Copy className="w-4 h-4 sm:w-3.5 sm:h-3.5" />}
                 </button>
               </div>
 
               {/* Phone */}
               <div className="p-3.5 rounded-xl bg-black border border-neutral-800 hover:border-neutral-600 flex items-center justify-between gap-3 group transition-colors">
-                <div className="flex items-center gap-3 overflow-hidden">
+                <div className="flex items-center gap-3 overflow-hidden min-w-0">
                   <div className="p-2 rounded-lg bg-neutral-900 border border-neutral-800 text-white shrink-0">
                     <Phone className="w-4 h-4" />
                   </div>
-                  <div className="overflow-hidden">
+                  <div className="overflow-hidden min-w-0">
                     <p className="text-[10px] font-mono text-neutral-500 uppercase tracking-wider">Phone / WhatsApp</p>
                     <a
                       href="tel:+27713255377"
@@ -183,10 +185,11 @@ const Contact = () => {
                 </div>
                 <button
                   onClick={() => handleCopy("+27713255377", "phone")}
-                  className="p-1.5 rounded-lg bg-neutral-900 border border-neutral-800 hover:border-neutral-600 text-neutral-400 hover:text-white transition-colors shrink-0"
+                  className="p-2.5 sm:p-1.5 rounded-lg bg-neutral-900 border border-neutral-800 hover:border-neutral-600 text-neutral-400 hover:text-white transition-colors shrink-0 active:scale-95"
                   title="Copy phone number"
+                  aria-label="Copy phone number"
                 >
-                  {copiedPhone ? <Check className="w-3.5 h-3.5 text-white" /> : <Copy className="w-3.5 h-3.5" />}
+                  {copiedPhone ? <Check className="w-4 h-4 sm:w-3.5 sm:h-3.5 text-white" /> : <Copy className="w-4 h-4 sm:w-3.5 sm:h-3.5" />}
                 </button>
               </div>
 
@@ -232,7 +235,7 @@ const Contact = () => {
 
           {/* Right Column: Contact Message Form (7 cols) */}
           <div className="lg:col-span-7">
-            <div className="p-6 sm:p-8 rounded-2xl bg-[#0a0a0a] border border-neutral-800 shadow-2xl space-y-6">
+            <div className="p-5 sm:p-8 rounded-2xl bg-[#0a0a0a] border border-neutral-800 shadow-2xl space-y-6">
               <div className="space-y-1">
                 <h3 className="text-xl font-bold font-display text-white flex items-center gap-2">
                   <MessageSquare className="w-5 h-5 text-neutral-400" />
@@ -256,7 +259,7 @@ const Contact = () => {
                       onChange={handleChange}
                       required
                       placeholder="e.g. Sarah Connor"
-                      className="bg-black border-neutral-800 focus:border-white focus:ring-1 focus:ring-white text-xs text-white placeholder:text-neutral-600 rounded-xl h-10"
+                      className="bg-black border-neutral-800 focus:border-white focus:ring-1 focus:ring-white text-base sm:text-xs text-white placeholder:text-neutral-600 rounded-xl h-11 sm:h-10"
                     />
                   </div>
                   <div className="space-y-1.5">
@@ -271,7 +274,7 @@ const Contact = () => {
                       onChange={handleChange}
                       required
                       placeholder="sarah@company.com"
-                      className="bg-black border-neutral-800 focus:border-white focus:ring-1 focus:ring-white text-xs text-white placeholder:text-neutral-600 rounded-xl h-10"
+                      className="bg-black border-neutral-800 focus:border-white focus:ring-1 focus:ring-white text-base sm:text-xs text-white placeholder:text-neutral-600 rounded-xl h-11 sm:h-10"
                     />
                   </div>
                 </div>
@@ -287,7 +290,7 @@ const Contact = () => {
                     onChange={handleChange}
                     required
                     placeholder="Software Engineering Role / Knolink Architecture"
-                    className="bg-black border-neutral-800 focus:border-white focus:ring-1 focus:ring-white text-xs text-white placeholder:text-neutral-600 rounded-xl h-10"
+                    className="bg-black border-neutral-800 focus:border-white focus:ring-1 focus:ring-white text-base sm:text-xs text-white placeholder:text-neutral-600 rounded-xl h-11 sm:h-10"
                   />
                 </div>
 
@@ -303,14 +306,14 @@ const Contact = () => {
                     required
                     placeholder="Describe project requirements, engineering role specifics, or ideas..."
                     rows={5}
-                    className="bg-black border-neutral-800 focus:border-white focus:ring-1 focus:ring-white text-xs text-white placeholder:text-neutral-600 rounded-xl resize-none"
+                    className="bg-black border-neutral-800 focus:border-white focus:ring-1 focus:ring-white text-base sm:text-xs text-white placeholder:text-neutral-600 rounded-xl resize-none"
                   />
                 </div>
 
                 <Button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full bg-white hover:bg-neutral-200 text-black font-bold text-xs h-11 rounded-xl shadow-md transition-colors"
+                  className="w-full bg-white hover:bg-neutral-200 text-black font-bold text-sm sm:text-xs h-12 sm:h-11 rounded-xl shadow-md transition-colors"
                 >
                   {isSubmitting ? (
                     "Transmitting payload..."

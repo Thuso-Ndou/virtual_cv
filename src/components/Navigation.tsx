@@ -35,9 +35,18 @@ const Navigation = () => {
       }
     };
 
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  useEffect(() => {
+    if (!isMenuOpen) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setIsMenuOpen(false);
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [isMenuOpen]);
 
   const scrollToSection = (sectionId: string) => {
     document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth" });
@@ -91,104 +100,119 @@ const Navigation = () => {
             ))}
           </nav>
 
-          {/* Right Action Toolbar */}
-          <div className="hidden sm:flex items-center space-x-3">
-            <a
-              href="https://github.com/Thuso-Ndou"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2 rounded-lg bg-neutral-900 border border-neutral-800 text-neutral-400 hover:text-white hover:border-neutral-600 transition-colors"
-              title="GitHub Profile"
-            >
-              <Github className="w-4 h-4" />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/thuso-ndou-511371251"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2 rounded-lg bg-neutral-900 border border-neutral-800 text-neutral-400 hover:text-white hover:border-neutral-600 transition-colors"
-              title="LinkedIn Profile"
-            >
-              <Linkedin className="w-4 h-4" />
-            </a>
+          {/* Right Action Toolbar (Desktop & Tablet) + Mobile/Tablet Menu Toggle */}
+          <div className="flex items-center space-x-2 sm:space-x-3">
+            <div className="hidden sm:flex items-center space-x-2.5">
+              <a
+                href="https://github.com/Thuso-Ndou"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-2 rounded-lg bg-neutral-900 border border-neutral-800 text-neutral-400 hover:text-white hover:border-neutral-600 transition-colors"
+                title="GitHub Profile"
+                aria-label="GitHub Profile"
+              >
+                <Github className="w-4 h-4" />
+              </a>
+              <a
+                href="https://www.linkedin.com/in/thuso-ndou-511371251"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-2 rounded-lg bg-neutral-900 border border-neutral-800 text-neutral-400 hover:text-white hover:border-neutral-600 transition-colors"
+                title="LinkedIn Profile"
+                aria-label="LinkedIn Profile"
+              >
+                <Linkedin className="w-4 h-4" />
+              </a>
 
-            <Button
-              size="sm"
-              onClick={downloadResume}
-              className="bg-white hover:bg-neutral-200 text-black font-semibold shadow-md text-xs px-3.5 h-9 rounded-xl"
-            >
-              <Download className="w-3.5 h-3.5 mr-1.5" />
-              Resume
-            </Button>
-          </div>
+              <Button
+                size="sm"
+                onClick={downloadResume}
+                className="bg-white hover:bg-neutral-200 text-black font-semibold shadow-md text-xs px-3.5 h-9 rounded-xl"
+              >
+                <Download className="w-3.5 h-3.5 mr-1.5" />
+                Resume
+              </Button>
+            </div>
 
-          {/* Mobile Menu Toggle Button */}
-          <div className="flex sm:hidden items-center space-x-2">
+            {/* Mobile Resume Shortcut */}
             <Button
               size="sm"
               onClick={downloadResume}
               variant="outline"
-              className="h-8 px-2.5 text-xs border-neutral-700 bg-neutral-900 text-white"
+              className="flex sm:hidden h-10 px-3 text-xs border-neutral-700 bg-neutral-900 text-white rounded-xl"
+              aria-label="Download Resume"
             >
-              <Download className="w-3.5 h-3.5" />
+              <Download className="w-4 h-4" />
             </Button>
+
+            {/* Mobile & Tablet Menu Toggle Button (shown below lg) */}
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="p-2 rounded-lg bg-neutral-900 border border-neutral-800 text-neutral-400 hover:text-white focus:outline-none"
+              className="flex lg:hidden items-center justify-center w-10 h-10 rounded-xl bg-neutral-900 border border-neutral-800 text-neutral-300 hover:text-white focus:outline-none active:scale-95 transition-transform"
               aria-label="Toggle Navigation Menu"
+              aria-expanded={isMenuOpen}
             >
               {isMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
           </div>
         </div>
 
-        {/* Mobile Dropdown Menu */}
+        {/* Backdrop + Mobile/Tablet Dropdown Menu */}
         {isMenuOpen && (
-          <div className="lg:hidden mt-3 p-4 rounded-2xl bg-black border border-neutral-800 backdrop-blur-2xl shadow-2xl animate-fadeIn">
-            <div className="space-y-1">
-              {navItems.map((item) => (
-                <button
-                  key={item.id}
-                  onClick={() => scrollToSection(item.id)}
-                  className={`block w-full text-left px-3.5 py-2.5 rounded-xl text-sm font-medium transition-colors ${activeSection === item.id
-                      ? "bg-white text-black font-semibold"
-                      : "text-neutral-400 hover:text-white hover:bg-neutral-900"
-                    }`}
-                >
-                  {item.label}
-                </button>
-              ))}
-            </div>
-
-            <div className="pt-4 mt-3 border-t border-neutral-800 flex items-center justify-between">
-              <div className="flex items-center space-x-2">
-                <a
-                  href="https://github.com/Thuso-Ndou"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-2 rounded-lg bg-neutral-900 border border-neutral-800 text-neutral-400 hover:text-white"
-                >
-                  <Github className="w-4 h-4" />
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/thuso-ndou-511371251"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-2 rounded-lg bg-neutral-900 border border-neutral-800 text-neutral-400 hover:text-white"
-                >
-                  <Linkedin className="w-4 h-4" />
-                </a>
+          <>
+            <div
+              className="fixed inset-0 top-16 bg-black/60 backdrop-blur-sm lg:hidden -z-10"
+              onClick={() => setIsMenuOpen(false)}
+              aria-hidden="true"
+            />
+            <div className="lg:hidden mt-3 p-4 rounded-2xl bg-black/95 border border-neutral-800 backdrop-blur-2xl shadow-2xl animate-fadeIn max-h-[calc(100vh-5.5rem)] overflow-y-auto">
+              <div className="space-y-1">
+                {navItems.map((item) => (
+                  <button
+                    key={item.id}
+                    onClick={() => scrollToSection(item.id)}
+                    className={`block w-full text-left px-4 py-3 min-h-[44px] rounded-xl text-sm font-medium transition-colors ${activeSection === item.id
+                        ? "bg-white text-black font-semibold"
+                        : "text-neutral-300 hover:text-white hover:bg-neutral-900"
+                      }`}
+                  >
+                    {item.label}
+                  </button>
+                ))}
               </div>
-              <Button
-                size="sm"
-                onClick={downloadResume}
-                className="bg-white hover:bg-neutral-200 text-black font-semibold text-xs"
-              >
-                <Download className="w-3.5 h-3.5 mr-1" />
-                Download CV
-              </Button>
+
+              <div className="pt-4 mt-3 border-t border-neutral-800 flex items-center justify-between gap-3">
+                <div className="flex items-center space-x-2">
+                  <a
+                    href="https://github.com/Thuso-Ndou"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="p-2.5 rounded-xl bg-neutral-900 border border-neutral-800 text-neutral-300 hover:text-white"
+                    aria-label="GitHub Profile"
+                  >
+                    <Github className="w-4 h-4" />
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/in/thuso-ndou-511371251"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="p-2.5 rounded-xl bg-neutral-900 border border-neutral-800 text-neutral-300 hover:text-white"
+                    aria-label="LinkedIn Profile"
+                  >
+                    <Linkedin className="w-4 h-4" />
+                  </a>
+                </div>
+                <Button
+                  size="sm"
+                  onClick={downloadResume}
+                  className="bg-white hover:bg-neutral-200 text-black font-semibold text-xs h-10 px-4 rounded-xl"
+                >
+                  <Download className="w-3.5 h-3.5 mr-1.5" />
+                  Download CV
+                </Button>
+              </div>
             </div>
-          </div>
+          </>
         )}
       </div>
     </header>

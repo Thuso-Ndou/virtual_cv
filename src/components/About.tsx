@@ -30,8 +30,8 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="py-24 px-4 sm:px-6 lg:px-8 relative bg-black border-t border-neutral-800">
-      <div className="max-w-6xl mx-auto space-y-16">
+    <section id="about" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 relative bg-black border-t border-neutral-800 scroll-mt-16">
+      <div className="max-w-6xl mx-auto space-y-10 sm:space-y-16">
         {/* Section Header */}
         <div className="text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-neutral-900 border border-neutral-800 text-neutral-300 text-xs font-mono">
@@ -50,7 +50,7 @@ const About = () => {
         <div className="grid lg:grid-cols-12 gap-8 items-start">
           {/* Main Story (7 cols) */}
           <div className="lg:col-span-7 space-y-6">
-            <div className="p-6 sm:p-8 rounded-2xl bg-[#0a0a0a] border border-neutral-800 space-y-4 shadow-xl">
+            <div className="p-5 sm:p-8 rounded-2xl bg-[#0a0a0a] border border-neutral-800 space-y-4 shadow-xl">
               <h3 className="text-xl font-display font-semibold text-white flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-white" />
                 The Software Engineering Journey
@@ -96,43 +96,43 @@ const About = () => {
 
           {/* Quick Metrics & Highlights (5 cols) */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="p-6 rounded-2xl bg-[#0a0a0a] border border-neutral-800 space-y-5 shadow-xl">
+            <div className="p-5 sm:p-6 rounded-2xl bg-[#0a0a0a] border border-neutral-800 space-y-5 shadow-xl">
               <h3 className="text-base font-semibold text-white flex items-center gap-2">
-                <GraduationCap className="w-5 h-5 text-neutral-400" />
+                <GraduationCap className="w-5 h-5 text-neutral-400 shrink-0" />
                 Academic & Industry Foundations
               </h3>
 
-              <div className="space-y-4 text-xs sm:text-sm">
+              <div className="space-y-3.5 sm:space-y-4 text-xs sm:text-sm">
                 <div className="p-3.5 rounded-xl bg-black border border-neutral-800 space-y-1">
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-start sm:items-center justify-between gap-2">
                     <span className="font-semibold text-white">BSc in Information Technology</span>
-                    <span className="text-[11px] font-mono text-neutral-300 bg-neutral-900 px-2 py-0.5 rounded border border-neutral-800">Graduated</span>
+                    <span className="text-[11px] font-mono text-neutral-300 bg-neutral-900 px-2 py-0.5 rounded border border-neutral-800 shrink-0">Graduated</span>
                   </div>
                   <p className="text-neutral-400 text-xs">North-West University (NWU)</p>
                   <p className="text-neutral-500 text-[11px]">Object-Oriented Programming, Data Structures, DB Systems</p>
                 </div>
 
                 <div className="p-3.5 rounded-xl bg-black border border-neutral-800 space-y-1">
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-start sm:items-center justify-between gap-2">
                     <span className="font-semibold text-white">BSc (Honours) in Data Science</span>
-                    <span className="text-[11px] font-mono text-neutral-400 bg-neutral-900 px-2 py-0.5 rounded border border-neutral-800">Incomplete</span>
+                    <span className="text-[11px] font-mono text-neutral-400 bg-neutral-900 px-2 py-0.5 rounded border border-neutral-800 shrink-0">Incomplete</span>
                   </div>
                   <p className="text-neutral-400 text-xs">Eduvos</p>
                   <p className="text-neutral-500 text-[11px]">Machine Learning, Statistical Modeling, Big Data Systems</p>
                 </div>
 
                 <div className="p-3.5 rounded-xl bg-black border border-neutral-800 space-y-1">
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-start sm:items-center justify-between gap-2">
                     <span className="font-semibold text-white">IBM Data Science Professional</span>
-                    <span className="text-[11px] font-mono text-neutral-300 bg-neutral-900 px-2 py-0.5 rounded border border-neutral-800">Certified</span>
+                    <span className="text-[11px] font-mono text-neutral-300 bg-neutral-900 px-2 py-0.5 rounded border border-neutral-800 shrink-0">Certified</span>
                   </div>
                   <p className="text-neutral-400 text-xs">Data analysis, Python, statistical computing</p>
                 </div>
 
                 <div className="p-3.5 rounded-xl bg-black border border-neutral-800 space-y-1">
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-start sm:items-center justify-between gap-2">
                     <span className="font-semibold text-white">Microsoft Azure Fundamentals</span>
-                    <span className="text-[11px] font-mono text-neutral-300 bg-neutral-900 px-2 py-0.5 rounded border border-neutral-800">Cloud</span>
+                    <span className="text-[11px] font-mono text-neutral-300 bg-neutral-900 px-2 py-0.5 rounded border border-neutral-800 shrink-0">Cloud</span>
                   </div>
                   <p className="text-neutral-400 text-xs">Azure Compute, Storage, Identity & Governance</p>
                 </div>

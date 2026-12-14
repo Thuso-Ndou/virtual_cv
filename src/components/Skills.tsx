@@ -247,8 +247,8 @@ const Skills = () => {
     : skills.filter((s) => s.category === activeFilter);
 
   return (
-    <section id="skills" className="py-24 px-4 sm:px-6 lg:px-8 relative bg-black border-t border-neutral-800">
-      <div className="max-w-6xl mx-auto space-y-12">
+    <section id="skills" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 relative bg-black border-t border-neutral-800 scroll-mt-16">
+      <div className="max-w-6xl mx-auto space-y-8 sm:space-y-12">
         {/* Section Header */}
         <div className="text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-neutral-900 border border-neutral-800 text-neutral-300 text-xs font-mono">
@@ -264,7 +264,7 @@ const Skills = () => {
         </div>
 
         {/* Filter Navigation */}
-        <div className="flex justify-center overflow-x-auto pb-2 scrollbar-none">
+        <div className="flex justify-start sm:justify-center overflow-x-auto pb-2 scrollbar-none -mx-4 px-4 sm:mx-0 sm:px-0">
           <div className="inline-flex p-1.5 rounded-2xl bg-neutral-900 border border-neutral-800 backdrop-blur-md">
             {filterTabs.map((tab) => {
               const Icon = tab.icon;
@@ -272,13 +272,13 @@ const Skills = () => {
                 <button
                   key={tab.id}
                   onClick={() => setActiveFilter(tab.id)}
-                  className={`flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-xl text-xs font-medium transition-all whitespace-nowrap ${
+                  className={`flex items-center gap-2 px-3.5 sm:px-4 py-2.5 sm:py-2 rounded-xl text-xs font-medium transition-all whitespace-nowrap shrink-0 ${
                     activeFilter === tab.id
                       ? "bg-white text-black font-semibold shadow-md"
                       : "text-neutral-400 hover:text-white"
                   }`}
                 >
-                  <Icon className="w-3.5 h-3.5" />
+                  <Icon className="w-3.5 h-3.5 shrink-0" />
                   <span>{tab.label}</span>
                 </button>
               );
@@ -287,22 +287,22 @@ const Skills = () => {
         </div>
 
         {/* Skill Cards Grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
           {filteredSkills.map((skill, index) => {
             const Icon = skill.icon;
             return (
               <div
                 key={index}
-                className="p-5 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-all duration-300 flex flex-col justify-between group shadow-lg hover:shadow-xl hover:-translate-y-0.5"
+                className="p-4 sm:p-5 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-all duration-300 flex flex-col justify-between group shadow-lg hover:shadow-xl hover:-translate-y-0.5"
               >
                 <div className="space-y-3">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="flex items-center gap-3 min-w-0">
                       <div className="p-2 rounded-xl bg-neutral-900 border border-neutral-800 text-white flex items-center justify-center shrink-0">
                         <Icon className="w-5 h-5" size={20} />
                       </div>
-                      <div>
-                        <span className="text-sm font-bold text-white group-hover:text-neutral-200 transition-colors font-mono block">
+                      <div className="min-w-0">
+                        <span className="text-sm font-bold text-white group-hover:text-neutral-200 transition-colors font-mono block truncate">
                           {skill.name}
                         </span>
                         <span className="text-[10px] font-mono text-neutral-500">
@@ -310,7 +310,7 @@ const Skills = () => {
                         </span>
                       </div>
                     </div>
-                    <span className="text-[10px] font-mono px-2 py-0.5 rounded-md bg-neutral-900 text-neutral-300 border border-neutral-800">
+                    <span className="text-[10px] font-mono px-2 py-0.5 rounded-md bg-neutral-900 text-neutral-300 border border-neutral-800 shrink-0">
                       {skill.level}
                     </span>
                   </div>

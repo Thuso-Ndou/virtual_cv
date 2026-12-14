@@ -119,8 +119,8 @@ export const ExperienceTimeline = () => {
   ];
 
   return (
-    <section id="timeline" className="py-24 px-4 sm:px-6 lg:px-8 relative bg-black border-t border-neutral-800">
-      <div className="max-w-4xl mx-auto space-y-12">
+    <section id="timeline" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 relative bg-black border-t border-neutral-800 scroll-mt-16">
+      <div className="max-w-4xl mx-auto space-y-8 sm:space-y-12">
         {/* Section Header */}
         <div className="text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-neutral-900 border border-neutral-800 text-neutral-300 text-xs font-mono">
@@ -136,16 +136,16 @@ export const ExperienceTimeline = () => {
         </div>
 
         {/* Vertical Timeline */}
-        <div className="relative border-l-2 border-neutral-800 ml-4 sm:ml-8 space-y-8 pl-6 sm:pl-8">
+        <div className="relative border-l-2 border-neutral-800 ml-2 sm:ml-8 space-y-6 sm:space-y-8 pl-5 sm:pl-8">
           {milestones.map((item, index) => {
             const IconComponent = item.icon;
             return (
               <div key={index} className="relative group">
                 {/* Timeline Node Point */}
-                <div className="absolute -left-[31px] sm:-left-[39px] top-2 w-4 h-4 rounded-full bg-black border-2 border-neutral-600 group-hover:border-white group-hover:bg-white transition-all duration-300 shadow-sm" />
+                <div className="absolute -left-[27px] sm:-left-[39px] top-2 w-4 h-4 rounded-full bg-black border-2 border-neutral-600 group-hover:border-white group-hover:bg-white transition-all duration-300 shadow-sm" />
 
                 {/* Timeline Card */}
-                <div className="p-6 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-all duration-300 space-y-3 shadow-xl">
+                <div className="p-4 sm:p-6 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-all duration-300 space-y-3 shadow-xl">
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                     <div className="flex items-start gap-3">
                       <div className="p-2 rounded-xl bg-neutral-900 border border-neutral-800 text-white mt-0.5 shrink-0">
