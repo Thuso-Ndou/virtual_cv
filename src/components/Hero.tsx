@@ -1,10 +1,8 @@
 import { useEffect, useState } from "react";
 import { Button } from "./ui/button";
 import { ArrowDown, ArrowUpRight, Github, Linkedin, Terminal } from "lucide-react";
-import { Avatar, AvatarImage, AvatarFallback } from "./ui/avatar";
-import { InteractiveTerminal } from "./InteractiveTerminal";
 import { WordReveal, Reveal } from "./ui/motion";
-import avatarImg from "../assets/avatar.jpg";
+import avatarImg from "../assets/avatar.png";
 
 function useSastClock() {
   const [time, setTime] = useState<string>("");
@@ -60,12 +58,8 @@ const Hero = () => {
           <div className="flex items-center gap-2.5">
             <span className="text-neutral-600">00</span>
             <span className="text-neutral-700">/</span>
-            <span className="text-neutral-300 tracking-wider uppercase">Systems Engineer</span>
+            <span className="text-neutral-300 tracking-wider uppercase">Data | Software | System Engineer</span>
             <span className="hidden sm:inline-flex items-center gap-1.5 ml-2 pl-3 border-l border-neutral-800 text-neutral-400">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-400" />
-              </span>
               <span>Wits Enterprise &bull; Knolink</span>
             </span>
           </div>
@@ -83,28 +77,6 @@ const Hero = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center my-auto">
           {/* Left Column: Architectural Identity & Spec Sheet (7 cols) */}
           <div className="min-w-0 lg:col-span-7 space-y-6 sm:space-y-7 text-left">
-            {/* Compact Identity Lockup */}
-            <Reveal immediate delay={70} y={12} className="flex items-center gap-4">
-              <Avatar className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl border border-neutral-700 ring-2 ring-neutral-900 shadow-2xl shrink-0">
-                <AvatarImage
-                  src={avatarImg}
-                  alt="Thuso Ndou"
-                  className="object-cover object-top"
-                />
-                <AvatarFallback className="rounded-2xl text-base font-bold bg-neutral-900 text-white">
-                  TN
-                </AvatarFallback>
-              </Avatar>
-              <div className="min-w-0">
-                <p className="text-sm sm:text-base font-display font-bold text-white tracking-tight">
-                  Thuso Ndou
-                </p>
-                <p className="text-[11px] sm:text-xs font-mono text-neutral-400 truncate">
-                  Data Engineering &middot; Software Engineering &middot; AI Systems
-                </p>
-              </div>
-            </Reveal>
-
             {/* Primary Architectural Headline */}
             <div className="space-y-4">
               <h1 className="text-3xl sm:text-5xl lg:text-[3.4rem] font-display font-bold tracking-[-0.03em] leading-[1.06] text-white">
@@ -300,7 +272,14 @@ const Hero = () => {
                 +
               </span>
 
-              <InteractiveTerminal />
+              {/* Portrait */}
+              <figure className="relative overflow-hidden rounded-xl border border-neutral-800 bg-black shadow-2xl">
+                <img
+                  src={avatarImg}
+                  alt="Thuso Ndou"
+                  className="block w-full aspect-square object-cover object-top"
+                />
+              </figure>
             </div>
           </Reveal>
         </div>
