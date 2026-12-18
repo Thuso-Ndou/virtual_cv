@@ -21,7 +21,7 @@ export const InteractiveTerminal = () => {
             Knolink Engineering Console [v2.4.0-prod]
           </p>
           <p className="text-neutral-400 text-xs leading-relaxed">
-            Active Node: <span className="text-neutral-200 font-mono">thuso@knolink.co.za</span> • Runtimes: <span className="text-neutral-300 font-mono">Apolemia / Soma</span>
+            Active Node: <span className="text-neutral-200 font-mono">thuso@knolink.co.za</span> • Runtimes: <span className="text-neutral-300 font-mono">Apolemia / Soma / Hovier</span>
           </p>
           <p className="text-[11px] text-neutral-500">
             Type <span className="text-white font-mono font-medium">help</span> or click the command pills above to explore.
@@ -93,12 +93,15 @@ export const InteractiveTerminal = () => {
             <p className="text-neutral-300 text-xs leading-relaxed">
               Knolink is an independent research and engineering company building systems for machine intelligence.
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs font-mono">
               <div className="p-2 bg-[#0a0a0a] rounded border border-neutral-800">
                 <span className="text-white font-semibold">APOLEMIA:</span> Understory backend platform: Postgres, auth, storage, AI Gateway & RAG.
               </div>
               <div className="p-2 bg-[#0a0a0a] rounded border border-neutral-800">
                 <span className="text-white font-semibold">SOMA IDE:</span> Context-aware AST compiler & browser-native workspace.
+              </div>
+              <div className="p-2 bg-[#0a0a0a] rounded border border-neutral-800">
+                <span className="text-white font-semibold">HOVIER:</span> Query-first generative UI planning canvas with verified receipts & maps.
               </div>
             </div>
             <div className="flex items-center gap-3 text-xs text-neutral-400 pt-1">
@@ -148,6 +151,9 @@ export const InteractiveTerminal = () => {
               </li>
               <li>
                 <span className="text-white font-medium">Soma</span>: Intelligent Developer IDE & AST Compiler (<a href="https://soma.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white underline">Live Alpha</a>)
+              </li>
+              <li>
+                <span className="text-white font-medium">Hovier</span>: Query-first South African generative UI planning canvas with verified receipts & price matrices (<a href="https://hovier.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white underline">Live</a>)
               </li>
               <li>
                 <span className="text-white font-medium">Roots Online Butchery</span>: Full-Stack E-Commerce with Stripe payments & admin inventory (<a href="https://github.com/Thuso-Ndou/rootsonlinebutchery" target="_blank" rel="noopener noreferrer" className="text-white underline">GitHub</a>)

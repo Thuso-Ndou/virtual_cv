@@ -206,25 +206,122 @@ export const KnolinkIcon: React.FC<IconProps> = ({ className = "w-6 h-5", size =
   );
 };
 
-export const ApolemiaIcon: React.FC<IconProps> = ({ className = "w-5 h-5", size = 20, ...props }) => (
-  <svg width={size} height={size} viewBox="0 0 100 100" fill="none" className={className} {...props}>
-    <rect width="100" height="100" rx="20" fill="#1E1605"/>
-    <path d="M50 15L85 35V65L50 85L15 65V35L50 15Z" stroke="#FFAF01" strokeWidth="6" fill="none"/>
-    <path d="M50 30L70 42V58L50 70L30 58V42L50 30Z" fill="#FFAF01"/>
-    <path d="M50 15V85M15 35L85 65M15 65L85 35" stroke="#FF8204" strokeWidth="3" opacity="0.6"/>
-    <circle cx="50" cy="50" r="8" fill="#FFFFFF"/>
+export const ApolemiaIcon: React.FC<IconProps> = ({ className = "w-5 h-5", size = 20, ...props }) => {
+  const uid = React.useId().replace(/:/g, "");
+  return (
+    <svg width={size} height={size} viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" className={className} {...props}>
+      <defs>
+        <radialGradient id={`apoBloomTide-${uid}`} cx="30%" cy="30%" r="70%">
+          <stop offset="0%" stopColor="#9BC7D3" />
+          <stop offset="50%" stopColor="#4F899A" />
+          <stop offset="100%" stopColor="#265261" />
+        </radialGradient>
+        <radialGradient id={`apoBloomDeep-${uid}`} cx="70%" cy="70%" r="70%">
+          <stop offset="0%" stopColor="#557599" />
+          <stop offset="60%" stopColor="#354B6E" />
+          <stop offset="100%" stopColor="#23324C" />
+        </radialGradient>
+        <radialGradient id={`apoBloomSage-${uid}`} cx="40%" cy="25%" r="75%">
+          <stop offset="0%" stopColor="#B6DCD9" />
+          <stop offset="65%" stopColor="#6DA8A6" />
+          <stop offset="100%" stopColor="#366D71" />
+        </radialGradient>
+      </defs>
+      <g style={{ isolation: "isolate" }}>
+        <circle cx="80" cy="30" r="21" fill={`url(#apoBloomSage-${uid})`} opacity="0.9" />
+        <circle cx="80" cy="130" r="21" fill={`url(#apoBloomDeep-${uid})`} opacity="0.9" />
+        <circle cx="30" cy="80" r="21" fill={`url(#apoBloomTide-${uid})`} opacity="0.88" />
+        <circle cx="130" cy="80" r="21" fill={`url(#apoBloomDeep-${uid})`} opacity="0.92" />
+        <circle cx="45" cy="45" r="18" fill="#9CC5D4" opacity="0.85" />
+        <circle cx="115" cy="45" r="18" fill="#78B0BD" opacity="0.88" />
+        <circle cx="45" cy="115" r="18" fill="#587E9F" opacity="0.9" />
+        <circle cx="115" cy="115" r="18" fill="#3D5377" opacity="0.92" />
+        <path
+          d="M80 18 C108 18, 142 52, 142 80 C142 108, 108 142, 80 142 C52 142, 18 108, 18 80 C18 52, 52 18, 80 18 Z"
+          fill={`url(#apoBloomTide-${uid})`}
+          opacity="0.65"
+          style={{ mixBlendMode: "multiply" }}
+        />
+        <path
+          d="M80 38 C110 38, 128 60, 128 90 C128 120, 98 132, 78 126 C58 120, 50 100, 54 74 C58 50, 68 38, 80 38 Z"
+          fill={`url(#apoBloomDeep-${uid})`}
+          opacity="0.8"
+          style={{ mixBlendMode: "multiply" }}
+        />
+        <path
+          d="M80 32 C60 32, 42 48, 42 74 C42 100, 64 114, 84 114 C104 114, 118 94, 114 68 C110 46, 98 32, 80 32 Z"
+          fill={`url(#apoBloomSage-${uid})`}
+          opacity="0.75"
+          style={{ mixBlendMode: "multiply" }}
+        />
+        <path
+          d="M80 48 C92 48, 102 58, 102 70 C102 82, 92 92, 80 92 C68 92, 58 82, 58 70 C58 58, 68 48, 80 48 Z"
+          fill="#EAF5F7"
+          opacity="0.95"
+        />
+        <circle cx="80" cy="70" r="8.5" fill="#FFFFFF" />
+        <circle cx="80" cy="70" r="5.5" fill="#F4EFE6" />
+      </g>
+    </svg>
+  );
+};
+
+export const SupabaseIcon: React.FC<IconProps> = ({ className = "w-5 h-5", size = 20, ...props }) => (
+  <svg width={size} height={size} viewBox="0 0 109 113" fill="none" className={className} {...props}>
+    <path
+      d="M63.708 110.284c-2.86 3.601-8.658 1.628-8.727-2.97l-1.007-67.251h45.22c8.19 0 12.758 9.46 7.665 15.874l-43.151 54.347Z"
+      fill="#3ECF8E"
+    />
+    <path
+      d="M45.317 2.071c2.86-3.601 8.657-1.628 8.726 2.97l.442 67.251H9.83c-8.19 0-12.759-9.46-7.665-15.875L45.317 2.071Z"
+      fill="#3ECF8E"
+    />
   </svg>
 );
 
-export const SomaIcon: React.FC<IconProps> = ({ className = "w-5 h-5", size = 20, ...props }) => (
-  <svg width={size} height={size} viewBox="0 0 100 100" fill="none" className={className} {...props}>
-    <rect width="100" height="100" rx="20" fill="#031526"/>
-    <path d="M35 25L15 50L35 75" stroke="#0082E6" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round"/>
-    <path d="M65 25L85 50L65 75" stroke="#0082E6" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round"/>
-    <path d="M58 20L42 80" stroke="#50E6FF" strokeWidth="6" strokeLinecap="round"/>
-    <circle cx="50" cy="50" r="4" fill="#FFFFFF"/>
+export const HovierIcon: React.FC<IconProps> = ({ className = "w-5 h-5", size = 20, ...props }) => (
+  <svg width={size} height={size} viewBox="0 0 32 32" fill="none" className={className} {...props}>
+    <rect width="32" height="32" rx="8" fill="#F4EFE6" />
+    <rect x="0.5" y="0.5" width="31" height="31" rx="7.5" stroke="#2A2118" strokeOpacity="0.14" />
+    <path
+      d="M6.3 8.45L10.35 7.25H11.05V15.25C12.2 13.78 13.9 12.9 15.85 12.9C18.55 12.9 20.05 14.52 20.05 17.45V23.15L21.55 23.35V24.3H15.7V23.35L17.18 23.15V17.75C17.18 15.82 16.26 14.92 14.7 14.92C13.18 14.92 11.9 15.72 11.05 16.95V23.15L12.5 23.35V24.3H6.55V23.35L8.12 23.15V9.45L6.3 9.25V8.45Z"
+      fill="#2A2118"
+    />
+    <circle cx="24.6" cy="21.75" r="2.6" fill="#B5532F" />
   </svg>
 );
+
+export const SomaIcon: React.FC<IconProps> = ({ className = "w-5 h-5", size = 20, ...props }) => {
+  const uid = React.useId().replace(/:/g, "");
+  return (
+    <svg width={size} height={size} viewBox="0 0 160 120" fill="none" xmlns="http://www.w3.org/2000/svg" className={className} {...props}>
+      <defs>
+        <radialGradient id={`somaMarkLeft-${uid}`} cx="35%" cy="35%" r="65%">
+          <stop offset="0%" stopColor="#DE8662" stopOpacity="0.95" />
+          <stop offset="70%" stopColor="#B85633" stopOpacity="0.9" />
+          <stop offset="100%" stopColor="#9C4426" stopOpacity="0.85" />
+        </radialGradient>
+        <radialGradient id={`somaMarkRight-${uid}`} cx="45%" cy="30%" r="70%">
+          <stop offset="0%" stopColor="#F4CB70" stopOpacity="0.95" />
+          <stop offset="60%" stopColor="#E29E38" stopOpacity="0.9" />
+          <stop offset="100%" stopColor="#C68124" stopOpacity="0.85" />
+        </radialGradient>
+      </defs>
+      <g style={{ isolation: "isolate" }}>
+        <path
+          d="M52 24 C72 20, 86 38, 82 62 C78 84, 62 100, 42 98 C22 96, 12 78, 16 54 C20 32, 34 26, 52 24 Z"
+          fill={`url(#somaMarkLeft-${uid})`}
+          style={{ mixBlendMode: "multiply" }}
+        />
+        <path
+          d="M102 26 C124 28, 136 46, 132 70 C128 92, 110 102, 90 98 C72 94, 60 76, 64 52 C68 32, 82 24, 102 26 Z"
+          fill={`url(#somaMarkRight-${uid})`}
+          style={{ mixBlendMode: "multiply" }}
+        />
+      </g>
+    </svg>
+  );
+};
 
 export const PraxisIcon: React.FC<IconProps> = ({ className = "w-5 h-5", size = 20, ...props }) => (
   <svg width={size} height={size} viewBox="0 0 100 100" fill="none" className={className} {...props}>

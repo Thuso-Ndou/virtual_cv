@@ -10,6 +10,7 @@ import { Button } from "./ui/button";
 import {
   ApolemiaIcon,
   SomaIcon,
+  HovierIcon,
 } from "./icons/TechIcons";
 
 export const KnolinkSpotlight = () => {
@@ -37,6 +38,17 @@ export const KnolinkSpotlight = () => {
       domain: "soma.knolink.co.za",
       icon: SomaIcon,
       metrics: "AST parsing & WebAssembly sandboxing",
+    },
+    {
+      id: "hovier",
+      name: "HOVIER",
+      category: "AI Interface & GenUI",
+      tagline: "Clarity, on demand: a query-first planning canvas built on Apolemia.",
+      description: "Turns natural-language budgets and constraints into adaptive South African workspaces with verified Rand receipts, multi-store grocery price matrices, flight comparisons, interactive maps, and live source snapshots.",
+      url: "https://hovier.knolink.co.za",
+      domain: "hovier.knolink.co.za",
+      icon: HovierIcon,
+      metrics: "GenUI · SSE · Verified Receipts",
     },
   ];
 
@@ -74,6 +86,11 @@ export const KnolinkSpotlight = () => {
       question: "“How can models maintain deep context across complex codebases?”",
       detail: "Parsing hierarchical abstract syntax trees, synthesizing dependency contracts, and testing patches in WebAssembly sandboxes.",
     },
+    {
+      code: "HOVIER",
+      question: "“How should AI interfaces structure real-time decisions instead of walls of text?”",
+      detail: "Streaming Zod-validated generative UI blocks (budgets, price matrices, maps, and source-verified receipts) grounded in live local data.",
+    },
   ];
 
   return (
@@ -91,7 +108,7 @@ export const KnolinkSpotlight = () => {
           </h2>
 
           <p className="text-sm sm:text-base text-neutral-300 max-w-3xl mx-auto leading-relaxed">
-            “Intelligence is a systems problem.” At Knolink, Thuso Ndou builds a readable backend &amp; AI platform with <a href="https://apolemia.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Apolemia</a> and context-aware developer workspaces with <a href="https://soma.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Soma</a>.
+            “Intelligence is a systems problem.” At Knolink, Thuso Ndou builds a readable backend &amp; AI platform with <a href="https://apolemia.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Apolemia</a>, context-aware developer workspaces with <a href="https://soma.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Soma</a>, and generative UI planning interfaces with <a href="https://hovier.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Hovier</a>.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
@@ -105,7 +122,7 @@ export const KnolinkSpotlight = () => {
               </a>
             </Button>
             <span className="inline-flex items-center gap-1.5 text-xs text-neutral-300 bg-neutral-900 border border-neutral-800 px-3 py-1.5 rounded-xl font-mono">
-              2 Core Systems Live
+              3 Core Systems Live
             </span>
           </div>
         </div>
@@ -120,8 +137,8 @@ export const KnolinkSpotlight = () => {
                   : "text-neutral-400 hover:text-white"
                 }`}
             >
-              <span className="sm:hidden">Systems (02)</span>
-              <span className="hidden sm:inline">Flagship Systems (02)</span>
+              <span className="sm:hidden">Systems (03)</span>
+              <span className="hidden sm:inline">Flagship Systems (03)</span>
             </button>
             <button
               onClick={() => setActiveTab("thesis")}
@@ -148,7 +165,7 @@ export const KnolinkSpotlight = () => {
 
         {/* Dynamic Tab Content */}
         {activeTab === "systems" && (
-          <div className="grid sm:grid-cols-2 gap-4 sm:gap-5 animate-fadeIn">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 animate-fadeIn">
             {flagshipSystems.map((sys) => {
               const Icon = sys.icon;
               return (

@@ -69,7 +69,7 @@ const Hero = () => {
                   >
                     Apolemia
                   </a>{" "}
-                  (a backend &amp; AI platform for Postgres, auth, storage, and RAG) and{" "}
+                  (a backend &amp; AI platform for Postgres, auth, storage, and RAG),{" "}
                   <a
                     href="https://soma.knolink.co.za"
                     target="_blank"
@@ -78,7 +78,16 @@ const Hero = () => {
                   >
                     Soma
                   </a>{" "}
-                  (developer IDE &amp; tooling).
+                  (developer IDE &amp; tooling), and{" "}
+                  <a
+                    href="https://hovier.knolink.co.za"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-white hover:text-neutral-300 transition-colors"
+                  >
+                    Hovier
+                  </a>{" "}
+                  (generative UI planning canvas).
                 </p>
                 <p className="text-xs sm:text-sm text-neutral-400 font-mono">
                   BSc IT, North-West University (graduate) • BSc (Hons) Data Science, Eduvos (incomplete)
