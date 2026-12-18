@@ -110,7 +110,7 @@ export const KnolinkSpotlight = () => {
 
           <Reveal delay={120}>
             <p className="text-sm sm:text-base text-neutral-300 max-w-3xl mx-auto leading-relaxed">
-              “Intelligence is a systems problem.” At Knolink, Thuso Ndou builds a readable backend &amp; AI platform with <a href="https://apolemia.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Apolemia</a>, context-aware developer workspaces with <a href="https://soma.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Soma</a>, and generative UI planning interfaces with <a href="https://hovier.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Hovier</a>.
+              “Intelligence is a systems problem.” At Knolink, Thuso Ndou builds a readable backend &amp; AI platform with <a href="https://apolemia.knolink.co.za" target="_blank" rel="noopener noreferrer" className="underline decoration-neutral-700 underline-offset-4 hover:text-white hover:decoration-white transition-colors">Apolemia</a>, context-aware developer workspaces with <a href="https://soma.knolink.co.za" target="_blank" rel="noopener noreferrer" className="underline decoration-neutral-700 underline-offset-4 hover:text-white hover:decoration-white transition-colors">Soma</a>, and generative UI planning interfaces with <a href="https://hovier.knolink.co.za" target="_blank" rel="noopener noreferrer" className="underline decoration-neutral-700 underline-offset-4 hover:text-white hover:decoration-white transition-colors">Hovier</a>.
             </p>
           </Reveal>
 

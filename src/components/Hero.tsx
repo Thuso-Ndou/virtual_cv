@@ -91,13 +91,13 @@ const Hero = () => {
               <Reveal immediate delay={260} y={14}>
                 <p className="text-sm sm:text-base text-neutral-400 leading-relaxed max-w-2xl">
                   Data Engineer at{" "}
-                  <span className="text-neutral-200 font-medium">Wits Enterprise</span>{" "}
+                  <span>Wits Enterprise</span>{" "}
                   working on the Wits &times; merSETA Dark Room skills-mapping taxonomies (ESCO &amp; OFO). Founder of{" "}
                   <a
                     href="https://knolink.co.za"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-white underline decoration-neutral-700 underline-offset-4 hover:decoration-white transition-colors"
+                    className="underline decoration-neutral-700 underline-offset-4 hover:text-white hover:decoration-white transition-colors"
                   >
                     Knolink
                   </a>
@@ -106,7 +106,7 @@ const Hero = () => {
                     href="https://apolemia.knolink.co.za"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-white underline decoration-neutral-700 underline-offset-4 hover:decoration-white transition-colors"
+                    className="underline decoration-neutral-700 underline-offset-4 hover:text-white hover:decoration-white transition-colors"
                   >
                     Apolemia
                   </a>
@@ -115,7 +115,7 @@ const Hero = () => {
                     href="https://soma.knolink.co.za"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-white underline decoration-neutral-700 underline-offset-4 hover:decoration-white transition-colors"
+                    className="underline decoration-neutral-700 underline-offset-4 hover:text-white hover:decoration-white transition-colors"
                   >
                     Soma
                   </a>
@@ -124,7 +124,7 @@ const Hero = () => {
                     href="https://hovier.knolink.co.za"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-white underline decoration-neutral-700 underline-offset-4 hover:decoration-white transition-colors"
+                    className="underline decoration-neutral-700 underline-offset-4 hover:text-white hover:decoration-white transition-colors"
                   >
                     Hovier
                   </a>
