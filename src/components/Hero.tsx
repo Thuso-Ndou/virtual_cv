@@ -1,7 +1,8 @@
 import { Button } from "./ui/button";
-import { ArrowDown, Github, Linkedin, Layers, Code2, Database, ExternalLink, GraduationCap, Network } from "lucide-react";
+import { ArrowDown, Github, Linkedin, Layers, Code2, ExternalLink } from "lucide-react";
 import { Avatar, AvatarImage, AvatarFallback } from "./ui/avatar";
 import { InteractiveTerminal } from "./InteractiveTerminal";
+import { WordReveal, Reveal } from "./ui/motion";
 import avatarImg from "../assets/avatar.jpg";
 
 const Hero = () => {
@@ -12,7 +13,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="min-h-[100svh] relative pt-24 sm:pt-28 pb-10 sm:pb-16 px-4 sm:px-6 lg:px-8 flex flex-col justify-start lg:justify-center overflow-x-clip bg-black cyber-grid"
+      className="min-h-[100svh] relative pt-24 sm:pt-28 pb-10 sm:pb-16 px-4 sm:px-6 lg:px-8 flex flex-col justify-start lg:justify-center overflow-x-clip bg-black"
     >
       {/* Main Content Container */}
       <div className="relative z-10 w-full max-w-7xl mx-auto space-y-8 sm:space-y-12">
@@ -21,34 +22,40 @@ const Hero = () => {
           {/* Left Column: Core Identity & Narrative (7 cols) */}
           <div className="min-w-0 lg:col-span-7 space-y-5 sm:space-y-6 text-left">
             {/* Status Pill */}
-            <div className="inline-flex flex-wrap items-center gap-x-2 gap-y-0.5 px-3 sm:px-3.5 py-1.5 rounded-xl sm:rounded-full bg-neutral-900 border border-neutral-800 text-[11px] sm:text-xs font-mono max-w-full">
-              <span className="text-neutral-300">Data Engineer @ Wits Enterprise</span>
-              <span className="text-neutral-600">/</span>
-              <span className="text-white font-medium">Founder of Knolink</span>
-            </div>
+            <Reveal immediate delay={40} y={12}>
+              <div className="inline-flex flex-wrap items-center gap-x-2 gap-y-0.5 px-3 sm:px-3.5 py-1.5 rounded-xl sm:rounded-full bg-neutral-900 border border-neutral-800 text-[11px] sm:text-xs font-mono max-w-full">
+                <span className="text-neutral-300">Data Engineer @ Wits Enterprise</span>
+                <span className="text-neutral-600">/</span>
+                <span className="text-white font-medium">Founder of Knolink</span>
+              </div>
+            </Reveal>
 
             {/* Avatar + Main Headline */}
             <div className="space-y-3.5">
               <div className="flex items-center gap-4 sm:gap-6">
-                <Avatar className="w-20 h-20 sm:w-28 sm:h-28 lg:w-32 lg:h-32 border-2 border-neutral-600 ring-4 ring-neutral-900/90 shadow-2xl shrink-0">
-                  <AvatarImage
-                    src={avatarImg}
-                    alt="Thuso Ndou"
-                    className="object-cover object-top"
-                  />
-                  <AvatarFallback className="text-lg sm:text-xl font-bold bg-neutral-900 text-white">TN</AvatarFallback>
-                </Avatar>
+                <Reveal immediate delay={80} y={14}>
+                  <Avatar className="w-20 h-20 sm:w-28 sm:h-28 lg:w-32 lg:h-32 border-2 border-neutral-600 ring-4 ring-neutral-900/90 shadow-2xl shrink-0">
+                    <AvatarImage
+                      src={avatarImg}
+                      alt="Thuso Ndou"
+                      className="object-cover object-top"
+                    />
+                    <AvatarFallback className="text-lg sm:text-xl font-bold bg-neutral-900 text-white">TN</AvatarFallback>
+                  </Avatar>
+                </Reveal>
                 <div className="min-w-0">
                   <h1 className="text-3xl sm:text-5xl lg:text-6xl font-display font-extrabold tracking-tight leading-tight text-white">
-                    Thuso Ndou
+                    <WordReveal text="Thuso Ndou" immediate delay={100} stagger={75} />
                   </h1>
-                  <p className="text-[11px] sm:text-sm font-mono text-neutral-400 mt-1 leading-snug">
-                    Data Engineering • Software Engineering • AI Systems
-                  </p>
+                  <Reveal immediate delay={220} y={10}>
+                    <p className="text-[11px] sm:text-sm font-mono text-neutral-400 mt-1 leading-snug">
+                      Data Engineering • Software Engineering • AI Systems
+                    </p>
+                  </Reveal>
                 </div>
               </div>
 
-              <div className="space-y-2.5 pt-1 max-w-2xl">
+              <Reveal immediate delay={280} y={14} className="space-y-2.5 pt-1 max-w-2xl">
                 <p className="text-[13px] sm:text-base text-neutral-300 leading-relaxed font-normal">
                   I build data and software systems at the intersection of data engineering, artificial intelligence, and cloud infrastructure. As a{" "}
                   <span className="text-white">Data Engineer at Wits Enterprise</span>, I work on the Dark Room projects, a Wits × merSETA partnership, building skills-mapping taxonomies with ESCO and OFO. As Founder &amp; Software Developer at{" "}
@@ -92,11 +99,11 @@ const Hero = () => {
                 <p className="text-xs sm:text-sm text-neutral-400 font-mono">
                   BSc IT, North-West University (graduate) • BSc (Hons) Data Science, Eduvos (incomplete)
                 </p>
-              </div>
+              </Reveal>
             </div>
 
             {/* CTAs & Social Connections */}
-            <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-2.5 sm:gap-3 pt-1">
+            <Reveal immediate delay={360} y={14} className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-2.5 sm:gap-3 pt-1">
               <div className="grid grid-cols-2 sm:flex items-center gap-2.5 sm:gap-3 w-full sm:w-auto">
                 <Button
                   size="default"
@@ -153,43 +160,13 @@ const Hero = () => {
                   <span className="sm:hidden">Knolink</span>
                 </a>
               </div>
-            </div>
+            </Reveal>
           </div>
 
           {/* Right Column: Interactive Console & Sandbox (5 cols) */}
-          <div className="min-w-0 lg:col-span-5 w-full">
+          <Reveal immediate delay={220} y={20} className="min-w-0 lg:col-span-5 w-full">
             <InteractiveTerminal />
-          </div>
-        </div>
-
-        {/* Bottom Horizontal Engineering Stat Bar */}
-        <div className="pt-6 sm:pt-8 border-t border-neutral-800 grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 text-left">
-          <div className="p-3.5 sm:p-4 rounded-xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-colors">
-            <div className="flex items-center gap-2 text-white mb-1 font-mono">
-              <Network className="w-4 h-4 text-neutral-400 shrink-0" />
-              <span className="text-lg sm:text-xl font-bold text-white">ESCO × OFO</span>
-            </div>
-            <p className="text-xs font-semibold text-neutral-300">Data Engineer @ Wits Enterprise</p>
-            <p className="text-[11px] text-neutral-500 font-mono">Skills Taxonomies • Wits × merSETA</p>
-          </div>
-
-          <div className="p-3.5 sm:p-4 rounded-xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-colors">
-            <div className="flex items-center gap-2 text-white mb-1 font-mono">
-              <Database className="w-4 h-4 text-neutral-400 shrink-0" />
-              <span className="text-lg sm:text-xl font-bold text-white">AI + Cloud</span>
-            </div>
-            <p className="text-xs font-semibold text-neutral-300">AI &amp; Cloud Systems</p>
-            <p className="text-[11px] text-neutral-500 font-mono">Azure &bull; Postgres &bull; OpenAI</p>
-          </div>
-
-          <div className="p-3.5 sm:p-4 rounded-xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-colors">
-            <div className="flex items-center gap-2 text-white mb-1 font-mono">
-              <GraduationCap className="w-4 h-4 text-neutral-400 shrink-0" />
-              <span className="text-lg sm:text-xl font-bold text-white">BSc IT</span>
-            </div>
-            <p className="text-xs font-semibold text-neutral-300">North-West University</p>
-            <p className="text-[11px] text-neutral-500 font-mono">+ Data Science Honours coursework</p>
-          </div>
+          </Reveal>
         </div>
 
         {/* Scroll Down Indicator */}

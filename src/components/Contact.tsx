@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { WordReveal, Reveal } from "./ui/motion";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
 import { Textarea } from "./ui/textarea";
@@ -81,11 +82,13 @@ const Contact = () => {
             <span>DISPATCH & CONNECTIVITY</span>
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white tracking-tight">
-            Initiate Communication
+            <WordReveal text="Initiate Communication" stagger={65} />
           </h2>
-          <p className="text-sm sm:text-base text-neutral-400 max-w-2xl mx-auto font-normal leading-relaxed">
-            Whether you are discussing high-impact software engineering roles, data science projects, system architecture collaborations, or Knolink inquiries.
-          </p>
+          <Reveal delay={100}>
+            <p className="text-sm sm:text-base text-neutral-400 max-w-2xl mx-auto font-normal leading-relaxed">
+              Whether you are discussing high-impact software engineering roles, data science projects, system architecture collaborations, or Knolink inquiries.
+            </p>
+          </Reveal>
         </div>
 
         <div className="grid lg:grid-cols-12 gap-8 items-start">

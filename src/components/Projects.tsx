@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Button } from "./ui/button";
+import { WordReveal, Reveal, SpotlightCard } from "./ui/motion";
 import {
   ExternalLink,
   Github,
@@ -272,11 +273,13 @@ const Projects = () => {
             <span>PRODUCTION APPLICATIONS & SYSTEMS</span>
           </div>
           <h2 className="section-title">
-            Featured Engineered Projects
+            <WordReveal text="Featured Engineered Projects" stagger={55} />
           </h2>
-          <p className="section-subtitle">
-            A curated portfolio of full-stack platforms, backend & AI infrastructure, IDE compilers, and algorithms built with production engineering rigor.
-          </p>
+          <Reveal delay={100}>
+            <p className="section-subtitle">
+              A curated portfolio of full-stack platforms, backend & AI infrastructure, IDE compilers, and algorithms built with production engineering rigor.
+            </p>
+          </Reveal>
         </div>
 
         {/* Category Filters */}
@@ -299,12 +302,13 @@ const Projects = () => {
 
         {/* Projects Showcase Cards */}
         <div className="grid lg:grid-cols-2 gap-5 sm:gap-6">
-          {filteredProjects.map((project) => {
+          {filteredProjects.map((project, idx) => {
             const SystemIcon = project.systemIcon;
             return (
-              <div
+              <SpotlightCard
                 key={project.id}
-                className="p-5 sm:p-8 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-all duration-300 flex flex-col justify-between group shadow-xl"
+                delay={(idx % 2) * 85}
+                className="p-5 sm:p-8 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 flex flex-col justify-between group shadow-xl"
               >
                 <div className="space-y-4 sm:space-y-5">
                   {/* Top Metadata Header */}
@@ -422,11 +426,11 @@ const Projects = () => {
                       className="hidden sm:flex text-xs font-mono text-neutral-400 hover:text-white items-center gap-1 transition-colors"
                     >
                       <span>Explore System</span>
-                      <ArrowUpRight className="w-3.5 h-3.5" />
+                      <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                     </a>
                   )}
                 </div>
-              </div>
+              </SpotlightCard>
             );
           })}
         </div>

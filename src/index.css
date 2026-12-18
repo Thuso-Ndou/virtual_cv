@@ -185,4 +185,43 @@
   .scrollbar-none::-webkit-scrollbar {
     display: none;
   }
+
+  /* Interactive cursor spotlight + subtle lift on cards */
+  .spotlight-card {
+    --mouse-x: 50%;
+    --mouse-y: 50%;
+  }
+
+  .spotlight-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 350ms ease;
+    background: radial-gradient(
+      420px circle at var(--mouse-x) var(--mouse-y),
+      rgba(255, 255, 255, 0.075),
+      transparent 60%
+    );
+    z-index: 1;
+  }
+
+  .spotlight-card:hover::before {
+    opacity: 1;
+  }
+
+  .spotlight-card:hover {
+    transform: translate3d(0, -3px, 0) !important;
+    box-shadow: 0 20px 45px -20px rgba(255, 255, 255, 0.08);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .spotlight-card:hover {
+      transform: none !important;
+    }
+    .spotlight-card::before {
+      display: none;
+    }
+  }
 }

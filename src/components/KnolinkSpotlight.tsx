@@ -7,6 +7,7 @@ import {
   Cpu
 } from "lucide-react";
 import { Button } from "./ui/button";
+import { WordReveal, Reveal, SpotlightCard } from "./ui/motion";
 import {
   ApolemiaIcon,
   SomaIcon,
@@ -104,12 +105,14 @@ export const KnolinkSpotlight = () => {
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white tracking-tight">
-            Knolink: Systems Behind Intelligence
+            <WordReveal text="Knolink: Systems Behind Intelligence" stagger={55} />
           </h2>
 
-          <p className="text-sm sm:text-base text-neutral-300 max-w-3xl mx-auto leading-relaxed">
-            “Intelligence is a systems problem.” At Knolink, Thuso Ndou builds a readable backend &amp; AI platform with <a href="https://apolemia.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Apolemia</a>, context-aware developer workspaces with <a href="https://soma.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Soma</a>, and generative UI planning interfaces with <a href="https://hovier.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Hovier</a>.
-          </p>
+          <Reveal delay={120}>
+            <p className="text-sm sm:text-base text-neutral-300 max-w-3xl mx-auto leading-relaxed">
+              “Intelligence is a systems problem.” At Knolink, Thuso Ndou builds a readable backend &amp; AI platform with <a href="https://apolemia.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Apolemia</a>, context-aware developer workspaces with <a href="https://soma.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Soma</a>, and generative UI planning interfaces with <a href="https://hovier.knolink.co.za" target="_blank" rel="noopener noreferrer" className="text-white hover:text-neutral-300 transition-colors">Hovier</a>.
+            </p>
+          </Reveal>
 
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
             <Button
@@ -166,19 +169,20 @@ export const KnolinkSpotlight = () => {
         {/* Dynamic Tab Content */}
         {activeTab === "systems" && (
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 animate-fadeIn">
-            {flagshipSystems.map((sys) => {
+            {flagshipSystems.map((sys, idx) => {
               const Icon = sys.icon;
               return (
-                <div
+                <SpotlightCard
                   key={sys.id}
-                  className="p-5 sm:p-6 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-all flex flex-col justify-between group shadow-xl"
+                  delay={idx * 90}
+                  className="p-5 sm:p-6 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 flex flex-col justify-between group shadow-xl"
                 >
                   <div className="space-y-4">
                     <div className="flex items-center justify-between">
                       <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-neutral-900 border border-neutral-800 text-neutral-300 uppercase tracking-wider">
                         {sys.category}
                       </span>
-                      <div className="p-2 rounded-lg border border-neutral-800 bg-neutral-900 text-white">
+                      <div className="p-2 rounded-lg border border-neutral-800 bg-neutral-900 text-white group-hover:scale-110 transition-transform duration-300">
                         <Icon className="w-4 h-4" />
                       </div>
                     </div>
@@ -207,11 +211,11 @@ export const KnolinkSpotlight = () => {
                         className="text-white hover:underline flex items-center gap-1 font-semibold shrink-0"
                       >
                         <span>{sys.domain}</span>
-                        <ExternalLink className="w-3 h-3 text-white shrink-0" />
+                        <ExternalLink className="w-3 h-3 text-white shrink-0 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                       </a>
                     </div>
                   </div>
-                </div>
+                </SpotlightCard>
               );
             })}
           </div>

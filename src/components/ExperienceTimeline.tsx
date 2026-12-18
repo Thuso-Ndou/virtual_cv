@@ -1,5 +1,6 @@
 import { GraduationCap, Briefcase, Calendar, CheckCircle2, ShieldCheck, Database } from "lucide-react";
 import { AzureIcon, PythonIcon } from "./icons/TechIcons";
+import { WordReveal, Reveal, SpotlightCard } from "./ui/motion";
 
 interface Milestone {
   year: string;
@@ -128,11 +129,13 @@ export const ExperienceTimeline = () => {
             <span>CREDENTIALS & TRACK RECORD</span>
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white tracking-tight">
-            Education & Experience
+            <WordReveal text="Education & Experience" stagger={60} />
           </h2>
-          <p className="text-sm sm:text-base text-neutral-400 max-w-2xl mx-auto font-normal leading-relaxed">
-            Industry data engineering, independent system building, continuous learning, and certified cloud & security expertise.
-          </p>
+          <Reveal delay={100}>
+            <p className="text-sm sm:text-base text-neutral-400 max-w-2xl mx-auto font-normal leading-relaxed">
+              Industry data engineering, independent system building, continuous learning, and certified cloud & security expertise.
+            </p>
+          </Reveal>
         </div>
 
         {/* Vertical Timeline */}
@@ -145,7 +148,10 @@ export const ExperienceTimeline = () => {
                 <div className="absolute -left-[27px] sm:-left-[39px] top-2 w-4 h-4 rounded-full bg-black border-2 border-neutral-600 group-hover:border-white group-hover:bg-white transition-all duration-300 shadow-sm" />
 
                 {/* Timeline Card */}
-                <div className="p-4 sm:p-6 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-all duration-300 space-y-3 shadow-xl">
+                <SpotlightCard
+                  delay={index * 60}
+                  className="p-4 sm:p-6 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 space-y-3 shadow-xl"
+                >
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                     <div className="flex items-start gap-3">
                       <div className="p-2 rounded-xl bg-neutral-900 border border-neutral-800 text-white mt-0.5 shrink-0">
@@ -184,7 +190,7 @@ export const ExperienceTimeline = () => {
                       ))}
                     </ul>
                   </div>
-                </div>
+                </SpotlightCard>
               </div>
             );
           })}

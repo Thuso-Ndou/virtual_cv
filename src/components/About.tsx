@@ -1,5 +1,6 @@
 import { Award, GraduationCap, CheckCircle, Terminal } from "lucide-react";
 import { TypeScriptIcon, PineconeIcon, AzureIcon, StripeIcon } from "./icons/TechIcons";
+import { WordReveal, Reveal, SpotlightCard } from "./ui/motion";
 
 const About = () => {
   const engineeringPillars = [
@@ -39,18 +40,20 @@ const About = () => {
             <span>ENGINEERING PROFILE & BACKGROUND</span>
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white tracking-tight">
-            About Thuso Ndou
+            <WordReveal text="About Thuso Ndou" stagger={60} />
           </h2>
-          <p className="text-sm sm:text-base text-neutral-400 max-w-2xl mx-auto font-normal leading-relaxed">
-            A data and software engineer building at the intersection of data engineering, artificial intelligence, data science, and cloud infrastructure.
-          </p>
+          <Reveal delay={100}>
+            <p className="text-sm sm:text-base text-neutral-400 max-w-2xl mx-auto font-normal leading-relaxed">
+              A data and software engineer building at the intersection of data engineering, artificial intelligence, data science, and cloud infrastructure.
+            </p>
+          </Reveal>
         </div>
 
         {/* Narrative & Technical Journey */}
         <div className="grid lg:grid-cols-12 gap-8 items-start">
           {/* Main Story (7 cols) */}
           <div className="lg:col-span-7 space-y-6">
-            <div className="p-5 sm:p-8 rounded-2xl bg-[#0a0a0a] border border-neutral-800 space-y-4 shadow-xl">
+            <SpotlightCard className="p-5 sm:p-8 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 space-y-4 shadow-xl">
               <h3 className="text-xl font-display font-semibold text-white flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-white" />
                 The Software Engineering Journey
@@ -91,7 +94,7 @@ const About = () => {
                   ✓ IBM Data Science Certified
                 </span>
               </div>
-            </div>
+            </SpotlightCard>
           </div>
 
           {/* Quick Metrics & Highlights (5 cols) */}

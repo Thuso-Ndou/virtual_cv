@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { WordReveal, Reveal, SpotlightCard } from "./ui/motion";
 import { 
   Code2, 
   Server, 
@@ -256,11 +257,13 @@ const Skills = () => {
             <span>REAL-WORLD TOOLING & PROFICIENCY</span>
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white tracking-tight">
-            Engineering Tech Matrix
+            <WordReveal text="Engineering Tech Matrix" stagger={60} />
           </h2>
-          <p className="text-sm sm:text-base text-neutral-400 max-w-2xl mx-auto font-normal leading-relaxed">
-            Authentic languages, runtimes, vector databases, and cloud systems utilized across Knolink, Apolemia, Soma, and production platforms.
-          </p>
+          <Reveal delay={100}>
+            <p className="text-sm sm:text-base text-neutral-400 max-w-2xl mx-auto font-normal leading-relaxed">
+              Authentic languages, runtimes, vector databases, and cloud systems utilized across Knolink, Apolemia, Soma, Hovier, and production platforms.
+            </p>
+          </Reveal>
         </div>
 
         {/* Filter Navigation */}
@@ -291,9 +294,10 @@ const Skills = () => {
           {filteredSkills.map((skill, index) => {
             const Icon = skill.icon;
             return (
-              <div
-                key={index}
-                className="p-4 sm:p-5 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 transition-all duration-300 flex flex-col justify-between group shadow-lg hover:shadow-xl hover:-translate-y-0.5"
+              <SpotlightCard
+                key={skill.name}
+                delay={(index % 3) * 55}
+                className="p-4 sm:p-5 rounded-2xl bg-[#0a0a0a] border border-neutral-800 hover:border-neutral-600 flex flex-col justify-between group shadow-lg"
               >
                 <div className="space-y-3">
                   <div className="flex items-center justify-between gap-2">
@@ -328,7 +332,7 @@ const Skills = () => {
                     Active In Stack
                   </span>
                 </div>
-              </div>
+              </SpotlightCard>
             );
           })}
         </div>
