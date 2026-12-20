@@ -29,7 +29,7 @@ export const ExperienceTimeline = () => {
       icon: Database,
     },
     {
-      year: "2025 (Incomplete)",
+      year: "Jul 2026 - Dec 2026",
       role: "BSc (Honours) in Data Science (Incomplete)",
       organization: "Eduvos",
       category: "Degree",
