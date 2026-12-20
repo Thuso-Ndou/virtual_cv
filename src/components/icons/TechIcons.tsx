@@ -291,37 +291,26 @@ export const HovierIcon: React.FC<IconProps> = ({ className = "w-5 h-5", size = 
   </svg>
 );
 
-export const SomaIcon: React.FC<IconProps> = ({ className = "w-5 h-5", size = 20, ...props }) => {
-  const uid = React.useId().replace(/:/g, "");
-  return (
-    <svg width={size} height={size} viewBox="0 0 160 120" fill="none" xmlns="http://www.w3.org/2000/svg" className={className} {...props}>
-      <defs>
-        <radialGradient id={`somaMarkLeft-${uid}`} cx="35%" cy="35%" r="65%">
-          <stop offset="0%" stopColor="#DE8662" stopOpacity="0.95" />
-          <stop offset="70%" stopColor="#B85633" stopOpacity="0.9" />
-          <stop offset="100%" stopColor="#9C4426" stopOpacity="0.85" />
-        </radialGradient>
-        <radialGradient id={`somaMarkRight-${uid}`} cx="45%" cy="30%" r="70%">
-          <stop offset="0%" stopColor="#F4CB70" stopOpacity="0.95" />
-          <stop offset="60%" stopColor="#E29E38" stopOpacity="0.9" />
-          <stop offset="100%" stopColor="#C68124" stopOpacity="0.85" />
-        </radialGradient>
-      </defs>
-      <g style={{ isolation: "isolate" }}>
-        <path
-          d="M52 24 C72 20, 86 38, 82 62 C78 84, 62 100, 42 98 C22 96, 12 78, 16 54 C20 32, 34 26, 52 24 Z"
-          fill={`url(#somaMarkLeft-${uid})`}
-          style={{ mixBlendMode: "multiply" }}
-        />
-        <path
-          d="M102 26 C124 28, 136 46, 132 70 C128 92, 110 102, 90 98 C72 94, 60 76, 64 52 C68 32, 82 24, 102 26 Z"
-          fill={`url(#somaMarkRight-${uid})`}
-          style={{ mixBlendMode: "multiply" }}
-        />
-      </g>
-    </svg>
-  );
-};
+export const SomaIcon: React.FC<IconProps> = ({ className = "w-5 h-5", size = 20, ...props }) => (
+  <svg
+    width={size}
+    height={size}
+    viewBox="16 16 88 88"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    className={className}
+    {...props}
+  >
+    <path
+      d="M 20 36 Q 20 20, 36 20 L 84 20 Q 100 20, 100 36 L 100 37 Q 100 40, 97 40 L 69 40 Q 66 40, 64.5 42.5 L 48.5 67.5 Q 47 70, 44 70 L 23 70 Q 20 70, 20 67 Z"
+      fill="currentColor"
+    />
+    <path
+      d="M 100 84 Q 100 100, 84 100 L 36 100 Q 20 100, 20 84 L 20 83 Q 20 80, 23 80 L 51 80 Q 54 80, 55.5 77.5 L 71.5 52.5 Q 73 50, 76 50 L 97 50 Q 100 50, 100 53 Z"
+      fill="currentColor"
+    />
+  </svg>
+);
 
 export const PraxisIcon: React.FC<IconProps> = ({ className = "w-5 h-5", size = 20, ...props }) => (
   <svg width={size} height={size} viewBox="0 0 100 100" fill="none" className={className} {...props}>
